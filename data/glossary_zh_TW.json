@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-11-30T11:22:31+08:00",
+  "updated_at": "2026-11-30T11:31:02+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -4683,6 +4683,30 @@
       "note": "",
       "updated_at": "2026-11-30T11:22:31+08:00",
       "first_seen": "2026-11-30T11:22:31+08:00"
+    },
+    "No swarm in this conversation": {
+      "zh": "此對話中沒有 swarm。",
+      "status": "translated",
+      "context": "swarm UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:31:02+08:00",
+      "first_seen": "2026-11-30T11:31:02+08:00"
+    },
+    "Open this pane from a conversation to see its swarm. Swarms started there appear here automatically; start one with /swarm.": {
+      "zh": "從對話中開啟此面板以查看其 swarm。在該處啟動的 swarm 會自動顯示於此；使用 /swarm 開始一個。",
+      "status": "translated",
+      "context": "swarm UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:31:02+08:00",
+      "first_seen": "2026-11-30T11:31:02+08:00"
+    },
+    "Watching for a swarm": {
+      "zh": "正在等待 swarm...",
+      "status": "translated",
+      "context": "swarm UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:31:02+08:00",
+      "first_seen": "2026-11-30T11:31:02+08:00"
     }
   },
   "patterns": [

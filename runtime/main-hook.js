@@ -54,10 +54,20 @@
     if (!norm) return null;
     const direct = Object.prototype.hasOwnProperty.call(glossary.entries, norm) ? glossary.entries[norm] : null;
     if (typeof direct === 'string' && direct) return direct;
-    if (norm.length >= 40) {
+    if (norm.length >= 30) {
       for (const key in glossary.entries) {
-        if (key.length < 40) continue;
-        if (norm.startsWith(key.slice(0, Math.min(key.length, 60)))) {
+        if (key.length < 30) continue;
+        const prefix = key.slice(0, Math.min(key.length, 50));
+        if (norm.startsWith(prefix)) {
+          const zh = glossary.entries[key];
+          if (typeof zh === 'string' && zh) return zh;
+        }
+      }
+    }
+    if (norm.length >= 30) {
+      for (const key in glossary.entries) {
+        if (key.length < 30) continue;
+        if (norm.indexOf(key) >= 0) {
           const zh = glossary.entries[key];
           if (typeof zh === 'string' && zh) return zh;
         }
