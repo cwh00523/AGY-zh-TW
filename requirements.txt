@@ -1,0 +1,9 @@
+customtkinter>=5.2.2
+psutil>=5.9.8
+Pillow>=10.0.0
+
+# 選用：解析 Chromium 快取中的 brotli 壓縮 bundle
+brotli>=1.1.0
+
+# 開發 / 測試
+pytest>=8.0.0

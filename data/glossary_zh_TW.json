@@ -1,0 +1,3388 @@
+{
+  "schema": 2,
+  "locale": "zh-TW",
+  "version": "1.0.0",
+  "updated_at": "2026-11-29T01:26:42+08:00",
+  "entries": {
+    "File": {
+      "zh": "檔案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Edit": {
+      "zh": "編輯",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "View": {
+      "zh": "檢視",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Help": {
+      "zh": "說明",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Window": {
+      "zh": "視窗",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Search": {
+      "zh": "搜尋",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Settings": {
+      "zh": "設定",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Open": {
+      "zh": "開啟",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Close": {
+      "zh": "關閉",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New": {
+      "zh": "新增",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add": {
+      "zh": "新增",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete": {
+      "zh": "刪除",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Remove": {
+      "zh": "移除",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Cancel": {
+      "zh": "取消",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Save": {
+      "zh": "儲存",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Apply": {
+      "zh": "套用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Reset": {
+      "zh": "重設",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Select": {
+      "zh": "選取",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy": {
+      "zh": "複製",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Paste": {
+      "zh": "貼上",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Cut": {
+      "zh": "剪下",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Undo": {
+      "zh": "復原",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Redo": {
+      "zh": "重做",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Show": {
+      "zh": "顯示",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Hide": {
+      "zh": "隱藏",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Enable": {
+      "zh": "啟用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Disable": {
+      "zh": "停用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Update": {
+      "zh": "更新",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Install": {
+      "zh": "安裝",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Sign in": {
+      "zh": "登入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Sign In": {
+      "zh": "登入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Sign out": {
+      "zh": "登出",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Log out": {
+      "zh": "登出",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Account": {
+      "zh": "帳戶",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Profile": {
+      "zh": "個人資料",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Agent": {
+      "zh": "代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Agents": {
+      "zh": "代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Chat": {
+      "zh": "聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Message": {
+      "zh": "訊息",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Messages": {
+      "zh": "訊息",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Project": {
+      "zh": "專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Projects": {
+      "zh": "專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Folder": {
+      "zh": "資料夾",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Folders": {
+      "zh": "資料夾",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Workspace": {
+      "zh": "工作區",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Workspaces": {
+      "zh": "工作區",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Terminal": {
+      "zh": "終端機",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Extension": {
+      "zh": "擴充功能",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Extensions": {
+      "zh": "擴充功能",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Theme": {
+      "zh": "佈景主題",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Language": {
+      "zh": "語言",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Keyboard": {
+      "zh": "鍵盤",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Shortcut": {
+      "zh": "快捷鍵",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Shortcuts": {
+      "zh": "快捷鍵",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Notification": {
+      "zh": "通知",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Notifications": {
+      "zh": "通知",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Privacy": {
+      "zh": "隱私權",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Security": {
+      "zh": "安全性",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Permission": {
+      "zh": "權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Permissions": {
+      "zh": "權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Error": {
+      "zh": "錯誤",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Warning": {
+      "zh": "警告",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Success": {
+      "zh": "成功",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading": {
+      "zh": "載入中",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Retry": {
+      "zh": "重試",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Continue": {
+      "zh": "繼續",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Back": {
+      "zh": "返回",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Next": {
+      "zh": "下一步",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Done": {
+      "zh": "完成",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Finish": {
+      "zh": "完成",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Start": {
+      "zh": "開始",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Stop": {
+      "zh": "停止",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Run": {
+      "zh": "執行",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Build": {
+      "zh": "建置",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Debug": {
+      "zh": "偵錯",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Preview": {
+      "zh": "預覽",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Editor": {
+      "zh": "編輯器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Code": {
+      "zh": "程式碼",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Review": {
+      "zh": "檢閱",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Changes": {
+      "zh": "變更",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "History": {
+      "zh": "歷史記錄",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Version": {
+      "zh": "版本",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "About": {
+      "zh": "關於",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Documentation": {
+      "zh": "說明文件",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Support": {
+      "zh": "支援",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Feedback": {
+      "zh": "意見回饋",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Report": {
+      "zh": "回報",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Send": {
+      "zh": "傳送",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Receive": {
+      "zh": "接收",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Upload": {
+      "zh": "上傳",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Download": {
+      "zh": "下載",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Import": {
+      "zh": "匯入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Export": {
+      "zh": "匯出",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Share": {
+      "zh": "分享",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Link": {
+      "zh": "連結",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Rename": {
+      "zh": "重新命名",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Move": {
+      "zh": "移動",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Duplicate": {
+      "zh": "複製",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Archive": {
+      "zh": "封存",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Pin": {
+      "zh": "釘選",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unpin": {
+      "zh": "取消釘選",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Mute": {
+      "zh": "靜音",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Block": {
+      "zh": "封鎖",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Accept": {
+      "zh": "接受",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Decline": {
+      "zh": "拒絕",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Approve": {
+      "zh": "核准",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Reject": {
+      "zh": "拒絕",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Submit": {
+      "zh": "提交",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Confirm": {
+      "zh": "確認",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Discard": {
+      "zh": "捨棄",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Dismiss": {
+      "zh": "關閉",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Ignore": {
+      "zh": "忽略",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Allow": {
+      "zh": "允許",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Deny": {
+      "zh": "拒絕",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Connect": {
+      "zh": "連線",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Disconnect": {
+      "zh": "中斷連線",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Refresh": {
+      "zh": "重新整理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Reload": {
+      "zh": "重新載入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Sync": {
+      "zh": "同步",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Restart": {
+      "zh": "重新啟動",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Pause": {
+      "zh": "暫停",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Resume": {
+      "zh": "繼續",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Play": {
+      "zh": "播放",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Record": {
+      "zh": "錄製",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Capture": {
+      "zh": "擷取",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Attach": {
+      "zh": "附加",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browse": {
+      "zh": "瀏覽",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Choose": {
+      "zh": "選擇",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Resize": {
+      "zh": "調整大小",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Zoom": {
+      "zh": "縮放",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Minimize": {
+      "zh": "最小化",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Maximize": {
+      "zh": "最大化",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Restore": {
+      "zh": "還原",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Fullscreen": {
+      "zh": "全螢幕",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Exit": {
+      "zh": "結束",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Quit": {
+      "zh": "結束",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Welcome": {
+      "zh": "歡迎",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Please": {
+      "zh": "請",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Sorry": {
+      "zh": "抱歉",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Thanks": {
+      "zh": "謝謝",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Thank you": {
+      "zh": "謝謝",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Try": {
+      "zh": "試用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Failed": {
+      "zh": "失敗",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unable": {
+      "zh": "無法",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Available": {
+      "zh": "可用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Enabled": {
+      "zh": "已啟用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Disabled": {
+      "zh": "已停用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Custom": {
+      "zh": "自訂",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Default": {
+      "zh": "預設",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "General": {
+      "zh": "一般",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Advanced": {
+      "zh": "進階",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Appearance": {
+      "zh": "外觀",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Behavior": {
+      "zh": "行為",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Network": {
+      "zh": "網路",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Model": {
+      "zh": "模型",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Quota": {
+      "zh": "配額",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Credits": {
+      "zh": "點數",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Remote": {
+      "zh": "遠端",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Control": {
+      "zh": "控制",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browser": {
+      "zh": "瀏覽器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Artifact": {
+      "zh": "成品",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Artifacts": {
+      "zh": "成品",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Subagent": {
+      "zh": "子代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Subagents": {
+      "zh": "子代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Background": {
+      "zh": "背景",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Task": {
+      "zh": "任務",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Tasks": {
+      "zh": "任務",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Skill": {
+      "zh": "技能",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Skills": {
+      "zh": "技能",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Hook": {
+      "zh": "鉤子",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Hooks": {
+      "zh": "鉤子",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Server": {
+      "zh": "伺服器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Tool": {
+      "zh": "工具",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Tools": {
+      "zh": "工具",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Context": {
+      "zh": "內容",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Rule": {
+      "zh": "規則",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Rules": {
+      "zh": "規則",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Memory": {
+      "zh": "記憶",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Workflow": {
+      "zh": "工作流程",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Workflows": {
+      "zh": "工作流程",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New Conversation": {
+      "zh": "新對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "New Chat": {
+      "zh": "新聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open Folder": {
+      "zh": "開啟資料夾",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open Settings": {
+      "zh": "開啟設定",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Keyboard Shortcuts": {
+      "zh": "鍵盤快捷鍵",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Provide Feedback": {
+      "zh": "提供意見回饋",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Code Search": {
+      "zh": "程式碼搜尋",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Background Tasks": {
+      "zh": "背景任務",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Background Task Output": {
+      "zh": "背景任務輸出",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Zoom In": {
+      "zh": "放大",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Zoom Out": {
+      "zh": "縮小",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Reset Zoom": {
+      "zh": "重設縮放",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Actual Size": {
+      "zh": "實際大小",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Toggle Sidebar": {
+      "zh": "切換側邊欄",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Search Conversations": {
+      "zh": "搜尋對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Archive Conversation": {
+      "zh": "封存對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Pin This Conversation": {
+      "zh": "釘選此對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unpin This Conversation": {
+      "zh": "取消釘選此對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Move Conversation Up": {
+      "zh": "上移對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Move Conversation Down": {
+      "zh": "下移對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New Workspace": {
+      "zh": "新工作區",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New Project": {
+      "zh": "新專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Create Project": {
+      "zh": "建立專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Select Project": {
+      "zh": "選取專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "No Project": {
+      "zh": "沒有專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Project Folders": {
+      "zh": "專案資料夾",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Project Agent": {
+      "zh": "專案代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Project General": {
+      "zh": "專案一般",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Terminal: Add to Chat": {
+      "zh": "終端機：新增至聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Split Terminal": {
+      "zh": "分割終端機",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New Terminal": {
+      "zh": "新終端機",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Kill Terminal": {
+      "zh": "終止終端機",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add to Chat": {
+      "zh": "新增至聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open in Side Panel": {
+      "zh": "在側邊面板開啟",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open in Remote Control": {
+      "zh": "在遠端控制中開啟",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Remote Control": {
+      "zh": "遠端控制",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Remote Control channel closed": {
+      "zh": "遠端控制通道已關閉",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Remote Control link": {
+      "zh": "遠端控制連結",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Enable Remote Control": {
+      "zh": "啟用遠端控制",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Not connected": {
+      "zh": "未連線",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Could not connect": {
+      "zh": "無法連線",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Not signed in": {
+      "zh": "未登入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Continue with Google": {
+      "zh": "使用 Google 繼續",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Continue with Google Cloud": {
+      "zh": "使用 Google Cloud 繼續",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Continue with different account": {
+      "zh": "使用不同帳戶繼續",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Having trouble signing in?": {
+      "zh": "登入遇到問題？",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Enter authorization code...": {
+      "zh": "輸入授權碼…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Paste a code instead": {
+      "zh": "改為貼上程式碼",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Account connected.": {
+      "zh": "帳戶已連線。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Connecting to language server...": {
+      "zh": "正在連線至語言伺服器…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Create a project first.": {
+      "zh": "請先建立專案。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Failed to add plugin.": {
+      "zh": "新增外掛失敗。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Failed to remove agent:": {
+      "zh": "移除代理失敗：",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Failed to save credential.": {
+      "zh": "儲存認證失敗。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Failed to toggle agent:": {
+      "zh": "切換代理失敗：",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Hidden by the preview policy.": {
+      "zh": "已被預覽原則隱藏。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading MCP servers...": {
+      "zh": "正在載入 MCP 伺服器…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading Notebook View...": {
+      "zh": "正在載入 Notebook 檢視…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading customizations...": {
+      "zh": "正在載入自訂項目…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading events...": {
+      "zh": "正在載入事件…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Loading plugins...": {
+      "zh": "正在載入外掛…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Manually customize individual settings.": {
+      "zh": "手動自訂個別設定。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Media upload failed after 3 attempts.": {
+      "zh": "媒體上傳在 3 次嘗試後失敗。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Output view background color.": {
+      "zh": "輸出檢視背景色。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Refreshing credentials...": {
+      "zh": "正在重新整理認證…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Switching back to normal keypad.": {
+      "zh": "切換回一般鍵盤。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "This sidecar failed to start.": {
+      "zh": "此 sidecar 無法啟動。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unknown error.": {
+      "zh": "未知錯誤。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Blocked by organization policy": {
+      "zh": "已被組織原則封鎖",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Disabled by organization policy": {
+      "zh": "已被組織原則停用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Attachments are currently disabled": {
+      "zh": "附件目前已停用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Audio file size exceeds 20MB limit": {
+      "zh": "音訊檔案大小超過 20MB 限制",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Choose Region": {
+      "zh": "選擇區域",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Clear Search": {
+      "zh": "清除搜尋",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Click to disable tool": {
+      "zh": "點擊以停用工具",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Click to enable tool": {
+      "zh": "點擊以啟用工具",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Close Panel": {
+      "zh": "關閉面板",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Close Tab": {
+      "zh": "關閉分頁",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Connect to SSH Host…": {
+      "zh": "連線至 SSH 主機…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Coordinator settings": {
+      "zh": "協調器設定",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy Command": {
+      "zh": "複製指令",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy Image": {
+      "zh": "複製圖片",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy Link": {
+      "zh": "複製連結",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy code": {
+      "zh": "複製程式碼",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy error messages": {
+      "zh": "複製錯誤訊息",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy output": {
+      "zh": "複製輸出",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Copy transcript": {
+      "zh": "複製逐字稿",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Could not read MCP config file": {
+      "zh": "無法讀取 MCP 設定檔",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Create New Project": {
+      "zh": "建立新專案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete All Data": {
+      "zh": "刪除所有資料",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete Permanently": {
+      "zh": "永久刪除",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete Terminal": {
+      "zh": "刪除終端機",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete comment": {
+      "zh": "刪除註解",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Delete side question": {
+      "zh": "刪除側邊問題",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Directory Viewer": {
+      "zh": "目錄檢視器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Discard comment draft": {
+      "zh": "捨棄註解草稿",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Embedded web preview": {
+      "zh": "嵌入式網頁預覽",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Global": {
+      "zh": "全域",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Global Permissions": {
+      "zh": "全域權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Terminal & Tooling Permissions": {
+      "zh": "終端機與工具權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Network Permissions": {
+      "zh": "網路權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "File Permissions": {
+      "zh": "檔案權限",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Terminal command auto execution": {
+      "zh": "終端機指令自動執行",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Include Jetski default customizations": {
+      "zh": "包含 Jetski 預設自訂項目",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Chief of Staff canvas": {
+      "zh": "幕僚長畫布",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Saved securely. Secret values are hidden after saving.": {
+      "zh": "已安全儲存。儲存後金鑰值將隱藏。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Auto (detected)": {
+      "zh": "自動（偵測）",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unknown": {
+      "zh": "未知",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Unknown error": {
+      "zh": "未知錯誤",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Try again": {
+      "zh": "再試一次",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "See more results": {
+      "zh": "查看更多結果",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Show less": {
+      "zh": "顯示較少",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Show Less": {
+      "zh": "顯示較少",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Show Whitespace Changes": {
+      "zh": "顯示空白變更",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Hide Whitespace Changes": {
+      "zh": "隱藏空白變更",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "View Split Diff": {
+      "zh": "檢視分割差異",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "View Stacked Diff": {
+      "zh": "檢視堆疊差異",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Toggle Overview Panel": {
+      "zh": "切換概覽面板",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open in Code Search": {
+      "zh": "在程式碼搜尋中開啟",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open in Full": {
+      "zh": "全螢幕開啟",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "File exceeds 512 KB table preview limit.": {
+      "zh": "檔案超過 512 KB 表格預覽限制。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Controls the actions the agent can take.": {
+      "zh": "控制代理可執行的動作。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Blocked, needs input": {
+      "zh": "已封鎖，需要輸入",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browser Subagent Viewer": {
+      "zh": "瀏覽器子代理檢視器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browser Task": {
+      "zh": "瀏覽器任務",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Cancel Task": {
+      "zh": "取消任務",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Canceled edit to": {
+      "zh": "已取消編輯",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Continue your work from another device with Remote Control. Scan the QR code or open the link below.": {
+      "zh": "使用遠端控制在其他裝置繼續工作。掃描 QR code 或開啟下方連結。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "An error occurred while submitting your feedback. Please try again.": {
+      "zh": "提交意見回饋時發生錯誤，請再試一次。",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Search MCP servers by name": {
+      "zh": "依名稱搜尋 MCP 伺服器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Search Remote…": {
+      "zh": "搜尋遠端…",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Select Environment": {
+      "zh": "選取環境",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Select All": {
+      "zh": "全選",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Send Immediately": {
+      "zh": "立即傳送",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Send message": {
+      "zh": "傳送訊息",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Send reply": {
+      "zh": "傳送回覆",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Stop Subagent": {
+      "zh": "停止子代理",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Submit Appeal": {
+      "zh": "提交申訴",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Virtual File Viewer": {
+      "zh": "虛擬檔案檢視器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add Context": {
+      "zh": "新增內容",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add Shortcut": {
+      "zh": "新增快捷鍵",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add Workspace": {
+      "zh": "新增工作區",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add account": {
+      "zh": "新增帳戶",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add anyway": {
+      "zh": "仍要新增",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add bundle": {
+      "zh": "新增套件",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add files": {
+      "zh": "新增檔案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add screenshot to conversation": {
+      "zh": "新增螢幕截圖至對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Advanced Settings": {
+      "zh": "進階設定",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Agent data is not available": {
+      "zh": "代理資料無法使用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Agent terminated due to error": {
+      "zh": "代理因錯誤而終止",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Agent: ": {
+      "zh": "代理：",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Always allowed": {
+      "zh": "一律允許",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Artifact updated by agent": {
+      "zh": "代理已更新成品",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Auto Pin": {
+      "zh": "自動釘選",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browse the Marketplace": {
+      "zh": "瀏覽市集",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Browsing history": {
+      "zh": "瀏覽歷史",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Built-in Browser": {
+      "zh": "內建瀏覽器",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Cancel recording": {
+      "zh": "取消錄音",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Cannot close `": {
+      "zh": "無法關閉 `",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Connected Components Compaction": {
+      "zh": "已連線元件壓縮",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Get started": {
+      "zh": "開始使用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Go Back": {
+      "zh": "返回",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Live chat": {
+      "zh": "即時聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "End Live chat": {
+      "zh": "結束即時聊天",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Mark done": {
+      "zh": "標記完成",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "New Tab": {
+      "zh": "新分頁",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Next match": {
+      "zh": "下一個相符項",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Next Page": {
+      "zh": "下一頁",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Open conversation": {
+      "zh": "開啟對話",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Open File": {
+      "zh": "開啟檔案",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Open IDE": {
+      "zh": "開啟 IDE",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Preview unavailable": {
+      "zh": "預覽無法使用",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Queue Message": {
+      "zh": "佇列訊息",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Refresh all credentials": {
+      "zh": "重新整理所有認證",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Request Review": {
+      "zh": "要求檢閱",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Runs as": {
+      "zh": "執行身分",
+      "status": "translated",
+      "context": "ui",
+      "note": "",
+      "updated_at": "2026-11-29T01:26:42+08:00"
+    },
+    "Add context": {
+      "zh": "新增內容",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Agent permissions preset selector, current: Turbo": {
+      "zh": "代理權限預設選擇器，目前：Turbo",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Announcements and tips": {
+      "zh": "公告與提示",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Archive conversation": {
+      "zh": "封存對話",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Ask anything, @ to mention, / for actions": {
+      "zh": "詢問任何問題，輸入 @ 提及、/ 執行動作",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Automations": {
+      "zh": "自動化",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Conversations": {
+      "zh": "對話",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Customizations": {
+      "zh": "自訂項目",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Display Options": {
+      "zh": "顯示選項",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Go Forward": {
+      "zh": "向前",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Message input": {
+      "zh": "訊息輸入",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "More actions": {
+      "zh": "更多動作",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "More options": {
+      "zh": "更多選項",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "New Conversation in Project": {
+      "zh": "在專案中新增對話",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "No conversations yet": {
+      "zh": "尚無對話",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Pin conversation": {
+      "zh": "釘選對話",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Project options": {
+      "zh": "專案選項",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Record voice memo": {
+      "zh": "錄製語音備忘錄",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Sidebar": {
+      "zh": "側邊欄",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Start Voice mode": {
+      "zh": "開始語音模式",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Typeahead menu": {
+      "zh": "自動完成選單",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Where the agent runs, current: This Computer": {
+      "zh": "代理執行位置，目前：這部電腦",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Hey Hu, what should we build today?": {
+      "zh": "嗨 Hu，今天要打造什麼？",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Local Checkout": {
+      "zh": "本機簽出",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "This Computer": {
+      "zh": "這部電腦",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Select model, current: Gemini 4 Hydrogen Medium": {
+      "zh": "選取模型，目前：Gemini 4 Hydrogen Medium",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Select project, current: linebot": {
+      "zh": "選取專案，目前：linebot",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T01:58:09+08:00"
+    },
+    "Application": {
+      "zh": "應用程式",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Models": {
+      "zh": "模型",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Give Feedback": {
+      "zh": "提供意見回饋",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Knowledge Work": {
+      "zh": "知識工作",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Software Engineering": {
+      "zh": "軟體工程",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Interface Layout": {
+      "zh": "介面配置",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Permission preset": {
+      "zh": "權限預設",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Tool permissions": {
+      "zh": "工具權限",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Network access rules": {
+      "zh": "網路存取規則",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Input Box": {
+      "zh": "輸入框",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Queued messages": {
+      "zh": "佇列訊息",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Voice mode": {
+      "zh": "語音模式",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Voice": {
+      "zh": "語音",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Microphone": {
+      "zh": "麥克風",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Volume": {
+      "zh": "音量",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Configure agent execution, queued message delivery, and permissions.": {
+      "zh": "設定代理執行、訊息佇列傳送與權限。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Simplified interface for research, writing, and everyday tasks.": {
+      "zh": "簡化介面，適合研究、寫作與日常任務。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Full interface for coding, developer tools, and managing agents.": {
+      "zh": "完整介面，適合程式設計、開發人員工具與管理代理。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Configure global allowed and denied resource permissions.": {
+      "zh": "設定全域允許與拒絕的資源權限。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Modify permissions for file, terminal, and MCP tools.": {
+      "zh": "修改檔案、終端機與 MCP 工具的權限。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Configure allowed and denied URLs for reading.": {
+      "zh": "設定允許與拒絕讀取的網址。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Configure when follow-up messages are sent.": {
+      "zh": "設定何時傳送後續訊息。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Keyboard shortcuts": {
+      "zh": "鍵盤快捷鍵",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Choose which key sends a message in the chat composer.": {
+      "zh": "選擇在聊天輸入框中傳送訊息的按鍵。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "The voice used in Voice mode. Powered by Gemini Live.": {
+      "zh": "語音模式使用的聲音，由 Gemini Live 提供。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Input device for voice mode and dictation.": {
+      "zh": "語音模式與聽寫的輸入裝置。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "How loud Antigravity's voice is.": {
+      "zh": "Antigravity 語音的音量。",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Change": {
+      "zh": "變更",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "System default": {
+      "zh": "系統預設",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Queue": {
+      "zh": "佇列",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Show All": {
+      "zh": "顯示全部",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Not in Project": {
+      "zh": "不在專案中",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "New Window": {
+      "zh": "新視窗",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Check for Updates": {
+      "zh": "檢查更新",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Docs": {
+      "zh": "說明文件",
+      "status": "translated",
+      "context": "ui",
+      "updated_at": "2026-11-29T02:06:56+08:00"
+    },
+    "Good to see you, Hu. What's next?": {
+      "zh": "很高興見到你，Hu。接下來要做什麼？",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "App version": {
+      "zh": "應用程式版本",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Auth and Billing": {
+      "zh": "驗證與帳單",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Browser actuation rules": {
+      "zh": "瀏覽器操作規則",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Bug Report": {
+      "zh": "錯誤回報",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Feature Request": {
+      "zh": "功能要求",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "General Feedback": {
+      "zh": "一般意見回饋",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Model Credits": {
+      "zh": "模型點數",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Model Quota": {
+      "zh": "模型配額",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Models & Usage": {
+      "zh": "模型與使用量",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Plugins": {
+      "zh": "外掛",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Preset": {
+      "zh": "預設集",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Remote Control Issue": {
+      "zh": "遠端控制問題",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Layout Controls": {
+      "zh": "版面配置控制",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Feedback Type": {
+      "zh": "意見回饋類型",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Description": {
+      "zh": "說明",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Email": {
+      "zh": "電子郵件",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Device name": {
+      "zh": "裝置名稱",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Download location": {
+      "zh": "下載位置",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Font size": {
+      "zh": "字型大小",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Font": {
+      "zh": "字型",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Light": {
+      "zh": "淺色",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Dark": {
+      "zh": "深色",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Accent": {
+      "zh": "強調色",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Contrast": {
+      "zh": "對比",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Foreground": {
+      "zh": "前景",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Background color picker": {
+      "zh": "背景色彩挑選器",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Foreground color picker": {
+      "zh": "前景色彩挑選器",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Accent color picker": {
+      "zh": "強調色彩挑選器",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Chime volume": {
+      "zh": "提示音音量",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Enable AI credit overages": {
+      "zh": "啟用 AI 點數超額",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Enable notifications for agent": {
+      "zh": "啟用代理通知",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Enable sounds for agent": {
+      "zh": "啟用代理音效",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Enable telemetry": {
+      "zh": "啟用遙測",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Marketing emails": {
+      "zh": "行銷電子郵件",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Manage Antigravity app settings.": {
+      "zh": "管理 Antigravity 應用程式設定。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Manage your model quota and credits.": {
+      "zh": "管理模型配額與點數。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Manage your notification preferences.": {
+      "zh": "管理通知偏好。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Manage your plan, credentials, and general preferences.": {
+      "zh": "管理方案、認證與一般偏好。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Keep in menu bar": {
+      "zh": "保留在功能表列",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Keep the app accessible from the menu bar and running in the background when all windows are closed.": {
+      "zh": "關閉所有視窗時，仍可從功能表列存取並在背景執行。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Prevent sleep": {
+      "zh": "防止睡眠",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Prevent the computer from sleeping while the app is running.": {
+      "zh": "應用程式執行時防止電腦進入睡眠。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Choose how much detail is shown during a conversation.": {
+      "zh": "選擇對話期間顯示的詳細程度。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Choose where links open by default when clicked.": {
+      "zh": "選擇點擊連結時預設開啟的位置。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Clear visited URLs and autocomplete suggestions from the built-in browser.": {
+      "zh": "清除內建瀏覽器的已造訪網址與自動完成建議。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Configure built-in browser, link opening, and browser subagent preferences.": {
+      "zh": "設定內建瀏覽器、連結開啟與瀏覽器子代理偏好。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Configure default behaviors, skills, and MCP servers.": {
+      "zh": "設定預設行為、技能與 MCP 伺服器。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Configure the agent's visual theme and display preferences.": {
+      "zh": "設定代理的視覺主題與顯示偏好。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Browse and enable plugins from the Build With Google catalog.": {
+      "zh": "瀏覽並啟用 Build With Google 目錄中的外掛。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "By using this app, you agree to its": {
+      "zh": "使用本應用程式即表示你同意其",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Learn more": {
+      "zh": "了解更多",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Legal Help": {
+      "zh": "法律說明",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Open System Preferences": {
+      "zh": "開啟系統設定",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Scan the code to open this device in Remote Control, or": {
+      "zh": "掃描碼以透過遠端控制開啟此裝置，或",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Set the volume of agent sounds.": {
+      "zh": "設定代理音效音量。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Play a sound when your action is needed or the agent finishes.": {
+      "zh": "需要你操作或代理完成時播放音效。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Receive product updates, tips, and promotions from Google Antigravity via email.": {
+      "zh": "透過電子郵件接收 Google Antigravity 的產品更新、提示與促銷訊息。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Interrupt the agent and send immediately.": {
+      "zh": "中斷代理並立即傳送。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Queue until after the current turn.": {
+      "zh": "排入佇列，等目前回合結束後傳送。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Press Enter to send, Shift+Enter for a new line.": {
+      "zh": "按 Enter 傳送，Shift+Enter 換行。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Press Ctrl+Enter to send, Enter for a new line.": {
+      "zh": "按 Ctrl+Enter 傳送，Enter 換行。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Enter always submits. This adds a second shortcut.": {
+      "zh": "Enter 一律傳送。這會新增第二個快捷鍵。",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Any error messages": {
+      "zh": "任何錯誤訊息",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Any relevant information": {
+      "zh": "任何相關資訊",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Describe the bug you encountered...": {
+      "zh": "描述你遇到的問題…",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Please list the steps to reproduce the issue": {
+      "zh": "請列出重現問題的步驟",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Attach Antigravity server logs": {
+      "zh": "附加 Antigravity 伺服器日誌",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Attach a screenshot (optional)": {
+      "zh": "附加螢幕截圖（選用）",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Expected behavior": {
+      "zh": "預期行為",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Actual behavior": {
+      "zh": "實際行為",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Open links in": {
+      "zh": "連結開啟位置",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "External Browser": {
+      "zh": "外部瀏覽器",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Other Customizations": {
+      "zh": "其他自訂項目",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Navigation": {
+      "zh": "導覽",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Customize": {
+      "zh": "自訂",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Clear": {
+      "zh": "清除",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Search shortcuts...": {
+      "zh": "搜尋快捷鍵…",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Search shortcuts": {
+      "zh": "搜尋快捷鍵",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Conversation": {
+      "zh": "對話",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Conversation steps": {
+      "zh": "對話步驟",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Code Preview": {
+      "zh": "程式碼預覽",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "Add to Chat/Quote": {
+      "zh": "新增至聊天／引用",
+      "status": "translated",
+      "context": "settings",
+      "updated_at": "2026-11-29T02:10:01+08:00"
+    }
+  },
+  "patterns": [
+    {
+      "en": "^Add shortcut for (.+)$",
+      "zh": "新增快捷鍵：{1}",
+      "flags": ""
+    },
+    {
+      "en": "^Remove shortcut (.+) for (.+)$",
+      "zh": "移除快捷鍵 {1}：{2}",
+      "flags": ""
+    },
+    {
+      "en": "^Shortcut (.+) for (.+)$",
+      "zh": "快捷鍵 {1}：{2}",
+      "flags": ""
+    }
+  ],
+  "protected": []
+}

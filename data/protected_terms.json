@@ -1,0 +1,10 @@
+[
+  "Antigravity", "AGY", "Google", "Gemini", "Chrome", "Chromium", "Electron",
+  "Windows", "macOS", "Linux", "WSL", "GitHub", "Git", "MCP", "LLM", "AI",
+  "API", "SDK", "CLI", "GUI", "UI", "URL", "URI", "JSON", "YAML", "CSV",
+  "HTML", "CSS", "JavaScript", "TypeScript", "Python", "Node.js", "npm",
+  "SSH", "OAuth", "HTTP", "HTTPS", "WebSocket", "WebRTC", "gRPC", "REST",
+  "CPU", "GPU", "RAM", "PID", "ID", "UUID", "JWT", "TLS", "SSL", "DNS",
+  "Docker", "Kubernetes", "SQL", "PDF", "Markdown", "Copilot", "Claude",
+  "GPT", "OpenAI", "Anthropic", "VS Code", "JetBrains", "Vim", "Emacs"
+]
