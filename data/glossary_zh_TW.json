@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-11-30T10:47:57+08:00",
+  "updated_at": "2026-11-30T11:01:23+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -3894,6 +3894,278 @@
       "note": "",
       "updated_at": "2026-11-30T10:47:57+08:00",
       "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "Keyboard shortcuts for quick navigation and control.": {
+      "zh": "用於快速導覽與控制的鍵盤快捷鍵。",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Open Conversation Picker": {
+      "zh": "開啟對話選擇器",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Open File Search": {
+      "zh": "開啟檔案搜尋",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Open Command Palette": {
+      "zh": "開啟命令面板",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Reopen Closed Tab": {
+      "zh": "重新開啟已關閉的分頁",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Select Previous Conversation": {
+      "zh": "選取上一個對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Select Next Conversation": {
+      "zh": "選取下一個對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Previous Side Panel Tab": {
+      "zh": "上一個側邊面板分頁",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Next Side Panel Tab": {
+      "zh": "下一個側邊面板分頁",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Open Keyboard Shortcuts": {
+      "zh": "開啟鍵盤快捷鍵",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Focus Input": {
+      "zh": "聚焦輸入框",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Submit Prompt (Alternate to Enter)": {
+      "zh": "送出提示（Enter 的替代鍵）",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Jump to Previous Prompt": {
+      "zh": "跳至上一個提示",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Jump to Next Prompt": {
+      "zh": "跳至下一個提示",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Cancel Generation": {
+      "zh": "取消生成",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Model Selector": {
+      "zh": "切換模型選擇器",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Project Selector": {
+      "zh": "切換專案選擇器",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Environment Selector": {
+      "zh": "切換環境選擇器",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Voice Recording": {
+      "zh": "切換語音錄製",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Mute Voice Mic": {
+      "zh": "靜音語音麥克風",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Mute Voice Speaker": {
+      "zh": "靜音語音喇叭",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Find in Conversation": {
+      "zh": "在對話中尋找",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Find in Pane": {
+      "zh": "在面板中尋找",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Comment on Selection": {
+      "zh": "對選取內容留言",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Side Question Selection": {
+      "zh": "側邊問題選取",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Split Conversation Horizontally": {
+      "zh": "水平分割對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Split Conversation Vertically": {
+      "zh": "垂直分割對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Pin / Unpin Conversation": {
+      "zh": "釘選／取消釘選對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Archive This Conversation": {
+      "zh": "封存此對話",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Side Panel": {
+      "zh": "切換側邊面板",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Maximize Side Panel": {
+      "zh": "切換最大化側邊面板",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Toggle Terminal": {
+      "zh": "切換終端機",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "New Terminal Tab": {
+      "zh": "新增終端機分頁",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
+    },
+    "Terminal: Select All": {
+      "zh": "終端機：全選",
+      "status": "translated",
+      "context": "keyboard shortcuts",
+      "note": "",
+      "updated_at": "2026-11-30T11:01:23+08:00",
+      "first_seen": "2026-11-30T11:01:23+08:00"
     }
   },
   "patterns": [
