@@ -149,6 +149,16 @@
     if (!norm || !enabled) return null;
     const direct = Object.prototype.hasOwnProperty.call(glossary.entries, norm) ? glossary.entries[norm] : null;
     if (typeof direct === 'string' && direct) return direct;
+    // 前綴匹配：處理 UI 截斷（ellipsis）的長字串
+    if (norm.length >= 40) {
+      for (const key in glossary.entries) {
+        if (key.length < 40) continue;
+        if (norm.startsWith(key.slice(0, Math.min(key.length, 60)))) {
+          const zh = glossary.entries[key];
+          if (typeof zh === 'string' && zh) return zh;
+        }
+      }
+    }
     for (const p of glossary.patterns) {
       const m = p.re.exec(norm);
       if (!m) continue;

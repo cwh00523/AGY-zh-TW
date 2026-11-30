@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-11-29T01:26:42+08:00",
+  "updated_at": "2026-11-30T10:47:57+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -2500,871 +2500,1400 @@
       "zh": "新增內容",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Agent permissions preset selector, current: Turbo": {
       "zh": "代理權限預設選擇器，目前：Turbo",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Announcements and tips": {
       "zh": "公告與提示",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Archive conversation": {
       "zh": "封存對話",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Ask anything, @ to mention, / for actions": {
       "zh": "詢問任何問題，輸入 @ 提及、/ 執行動作",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Automations": {
       "zh": "自動化",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Conversations": {
       "zh": "對話",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Customizations": {
       "zh": "自訂項目",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Display Options": {
       "zh": "顯示選項",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Go Forward": {
       "zh": "向前",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Message input": {
       "zh": "訊息輸入",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "More actions": {
       "zh": "更多動作",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "More options": {
       "zh": "更多選項",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "New Conversation in Project": {
       "zh": "在專案中新增對話",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "No conversations yet": {
       "zh": "尚無對話",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Pin conversation": {
       "zh": "釘選對話",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Project options": {
       "zh": "專案選項",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Record voice memo": {
       "zh": "錄製語音備忘錄",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Sidebar": {
       "zh": "側邊欄",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Start Voice mode": {
       "zh": "開始語音模式",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Typeahead menu": {
       "zh": "自動完成選單",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Where the agent runs, current: This Computer": {
       "zh": "代理執行位置，目前：這部電腦",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Hey Hu, what should we build today?": {
       "zh": "嗨 Hu，今天要打造什麼？",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Local Checkout": {
       "zh": "本機簽出",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "This Computer": {
       "zh": "這部電腦",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Select model, current: Gemini 4 Hydrogen Medium": {
       "zh": "選取模型，目前：Gemini 4 Hydrogen Medium",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Select project, current: linebot": {
       "zh": "選取專案，目前：linebot",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T01:58:09+08:00"
     },
     "Application": {
       "zh": "應用程式",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Models": {
       "zh": "模型",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Give Feedback": {
       "zh": "提供意見回饋",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Knowledge Work": {
       "zh": "知識工作",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Software Engineering": {
       "zh": "軟體工程",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Interface Layout": {
       "zh": "介面配置",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Permission preset": {
       "zh": "權限預設",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Tool permissions": {
       "zh": "工具權限",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Network access rules": {
       "zh": "網路存取規則",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Input Box": {
       "zh": "輸入框",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Queued messages": {
       "zh": "佇列訊息",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Voice mode": {
       "zh": "語音模式",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Voice": {
       "zh": "語音",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Microphone": {
       "zh": "麥克風",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Volume": {
       "zh": "音量",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Configure agent execution, queued message delivery, and permissions.": {
       "zh": "設定代理執行、訊息佇列傳送與權限。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Simplified interface for research, writing, and everyday tasks.": {
       "zh": "簡化介面，適合研究、寫作與日常任務。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Full interface for coding, developer tools, and managing agents.": {
       "zh": "完整介面，適合程式設計、開發人員工具與管理代理。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Configure global allowed and denied resource permissions.": {
       "zh": "設定全域允許與拒絕的資源權限。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Modify permissions for file, terminal, and MCP tools.": {
       "zh": "修改檔案、終端機與 MCP 工具的權限。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Configure allowed and denied URLs for reading.": {
       "zh": "設定允許與拒絕讀取的網址。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Configure when follow-up messages are sent.": {
       "zh": "設定何時傳送後續訊息。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Keyboard shortcuts": {
       "zh": "鍵盤快捷鍵",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Choose which key sends a message in the chat composer.": {
       "zh": "選擇在聊天輸入框中傳送訊息的按鍵。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "The voice used in Voice mode. Powered by Gemini Live.": {
       "zh": "語音模式使用的聲音，由 Gemini Live 提供。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Input device for voice mode and dictation.": {
       "zh": "語音模式與聽寫的輸入裝置。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "How loud Antigravity's voice is.": {
       "zh": "Antigravity 語音的音量。",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Change": {
       "zh": "變更",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "System default": {
       "zh": "系統預設",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Queue": {
       "zh": "佇列",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Show All": {
       "zh": "顯示全部",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Not in Project": {
       "zh": "不在專案中",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "New Window": {
       "zh": "新視窗",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Check for Updates": {
       "zh": "檢查更新",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Docs": {
       "zh": "說明文件",
       "status": "translated",
       "context": "ui",
+      "note": "",
       "updated_at": "2026-11-29T02:06:56+08:00"
     },
     "Good to see you, Hu. What's next?": {
       "zh": "很高興見到你，Hu。接下來要做什麼？",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "App version": {
       "zh": "應用程式版本",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Auth and Billing": {
       "zh": "驗證與帳單",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Browser actuation rules": {
       "zh": "瀏覽器操作規則",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Bug Report": {
       "zh": "錯誤回報",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Feature Request": {
       "zh": "功能要求",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "General Feedback": {
       "zh": "一般意見回饋",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Model Credits": {
       "zh": "模型點數",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Model Quota": {
       "zh": "模型配額",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Models & Usage": {
       "zh": "模型與使用量",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Plugins": {
       "zh": "外掛",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Preset": {
       "zh": "預設集",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Remote Control Issue": {
       "zh": "遠端控制問題",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Layout Controls": {
       "zh": "版面配置控制",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Feedback Type": {
       "zh": "意見回饋類型",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Description": {
       "zh": "說明",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Email": {
       "zh": "電子郵件",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Device name": {
       "zh": "裝置名稱",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Download location": {
       "zh": "下載位置",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Font size": {
       "zh": "字型大小",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Font": {
       "zh": "字型",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Light": {
       "zh": "淺色",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Dark": {
       "zh": "深色",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Accent": {
       "zh": "強調色",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Contrast": {
       "zh": "對比",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Foreground": {
       "zh": "前景",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Background color picker": {
       "zh": "背景色彩挑選器",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Foreground color picker": {
       "zh": "前景色彩挑選器",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Accent color picker": {
       "zh": "強調色彩挑選器",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Chime volume": {
       "zh": "提示音音量",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Enable AI credit overages": {
       "zh": "啟用 AI 點數超額",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Enable notifications for agent": {
       "zh": "啟用代理通知",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Enable sounds for agent": {
       "zh": "啟用代理音效",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Enable telemetry": {
       "zh": "啟用遙測",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Marketing emails": {
       "zh": "行銷電子郵件",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Manage Antigravity app settings.": {
       "zh": "管理 Antigravity 應用程式設定。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Manage your model quota and credits.": {
       "zh": "管理模型配額與點數。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Manage your notification preferences.": {
       "zh": "管理通知偏好。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Manage your plan, credentials, and general preferences.": {
       "zh": "管理方案、認證與一般偏好。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Keep in menu bar": {
       "zh": "保留在功能表列",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Keep the app accessible from the menu bar and running in the background when all windows are closed.": {
       "zh": "關閉所有視窗時，仍可從功能表列存取並在背景執行。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Prevent sleep": {
       "zh": "防止睡眠",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Prevent the computer from sleeping while the app is running.": {
       "zh": "應用程式執行時防止電腦進入睡眠。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Choose how much detail is shown during a conversation.": {
       "zh": "選擇對話期間顯示的詳細程度。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Choose where links open by default when clicked.": {
       "zh": "選擇點擊連結時預設開啟的位置。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Clear visited URLs and autocomplete suggestions from the built-in browser.": {
       "zh": "清除內建瀏覽器的已造訪網址與自動完成建議。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Configure built-in browser, link opening, and browser subagent preferences.": {
       "zh": "設定內建瀏覽器、連結開啟與瀏覽器子代理偏好。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Configure default behaviors, skills, and MCP servers.": {
       "zh": "設定預設行為、技能與 MCP 伺服器。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Configure the agent's visual theme and display preferences.": {
       "zh": "設定代理的視覺主題與顯示偏好。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Browse and enable plugins from the Build With Google catalog.": {
       "zh": "瀏覽並啟用 Build With Google 目錄中的外掛。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "By using this app, you agree to its": {
       "zh": "使用本應用程式即表示你同意其",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Learn more": {
       "zh": "了解更多",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Legal Help": {
       "zh": "法律說明",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Open System Preferences": {
       "zh": "開啟系統設定",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Scan the code to open this device in Remote Control, or": {
       "zh": "掃描碼以透過遠端控制開啟此裝置，或",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Set the volume of agent sounds.": {
       "zh": "設定代理音效音量。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Play a sound when your action is needed or the agent finishes.": {
       "zh": "需要你操作或代理完成時播放音效。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Receive product updates, tips, and promotions from Google Antigravity via email.": {
       "zh": "透過電子郵件接收 Google Antigravity 的產品更新、提示與促銷訊息。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Interrupt the agent and send immediately.": {
       "zh": "中斷代理並立即傳送。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Queue until after the current turn.": {
       "zh": "排入佇列，等目前回合結束後傳送。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Press Enter to send, Shift+Enter for a new line.": {
       "zh": "按 Enter 傳送，Shift+Enter 換行。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Press Ctrl+Enter to send, Enter for a new line.": {
       "zh": "按 Ctrl+Enter 傳送，Enter 換行。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Enter always submits. This adds a second shortcut.": {
       "zh": "Enter 一律傳送。這會新增第二個快捷鍵。",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Any error messages": {
       "zh": "任何錯誤訊息",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Any relevant information": {
       "zh": "任何相關資訊",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Describe the bug you encountered...": {
       "zh": "描述你遇到的問題…",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Please list the steps to reproduce the issue": {
       "zh": "請列出重現問題的步驟",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Attach Antigravity server logs": {
       "zh": "附加 Antigravity 伺服器日誌",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Attach a screenshot (optional)": {
       "zh": "附加螢幕截圖（選用）",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Expected behavior": {
       "zh": "預期行為",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Actual behavior": {
       "zh": "實際行為",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Open links in": {
       "zh": "連結開啟位置",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "External Browser": {
       "zh": "外部瀏覽器",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Other Customizations": {
       "zh": "其他自訂項目",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Navigation": {
       "zh": "導覽",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Customize": {
       "zh": "自訂",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Clear": {
       "zh": "清除",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Search shortcuts...": {
       "zh": "搜尋快捷鍵…",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Search shortcuts": {
       "zh": "搜尋快捷鍵",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Conversation": {
       "zh": "對話",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Conversation steps": {
       "zh": "對話步驟",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Code Preview": {
       "zh": "程式碼預覽",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
     },
     "Add to Chat/Quote": {
       "zh": "新增至聊天／引用",
       "status": "translated",
       "context": "settings",
+      "note": "",
       "updated_at": "2026-11-29T02:10:01+08:00"
+    },
+    "agy-customizations Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.": {
+      "zh": "Antigravity 自訂系統的完整指南與參考。用於解釋自訂系統的運作方式、載入優先順序、探索機制，並指導建立技能、規則、外掛、Hook 與 MCP 伺服器。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "agy-customizations Comprehensive guide and reference for the Antigravity Customization System. Use to explain how custom…": {
+      "zh": "Antigravity 自訂系統的完整指南與參考。用於解釋自訂系統的運作方式、載入優先順序、探索機制，並指導建立技能、規則、外掛、Hook 與 MCP 伺服器。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "antigravity-guide Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0.": {
+      "zh": "提供 Google Antigravity (AGY) 的完整指南、快速參考與網站地圖，包含 Antigravity CLI (agy)、Antigravity 2.0、Antigravity IDE、Python SDK、斜線指令、快捷鍵與自訂（技能、規則、MCP、sidecar）。當使用者詢問如何使用、設定或自訂 Antigravity、AGY、agy CLI、Antigravity IDE 或 Antigravity 2.0 時啟用此技能。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "antigravity-guide Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including t…": {
+      "zh": "提供 Google Antigravity (AGY) 的完整指南、快速參考與網站地圖，包含 Antigravity CLI (agy)、Antigravity 2.0、Antigravity IDE、Python SDK、斜線指令、快捷鍵與自訂（技能、規則、MCP、sidecar）。當使用者詢問如何使用、設定或自訂 Antigravity、AGY、agy CLI、Antigravity IDE 或 Antigravity 2.0 時啟用此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "automation Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated or recurring scheduled task (e.g. \"summarize my emails every morning\", \"every Monday send me a to-do list\"). Also triggered by the /automation slash command.": {
+      "zh": "設計與建立排程背景自動化的互動指南。當使用者想要建立自動化或週期性排程任務時使用（例如「每天早上摘要我的郵件」、「每週一寄送待辦清單」）。也可由 /automation 斜線指令觸發。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "automation Interactive guide to design and create a scheduled background automation. Use this skill when the user wants …": {
+      "zh": "設計與建立排程背景自動化的互動指南。當使用者想要建立自動化或週期性排程任務時使用（例如「每天早上摘要我的郵件」、「每週一寄送待辦清單」）。也可由 /automation 斜線指令觸發。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "conversations Manage local Antigravity conversations programmatically over HTTP+JSON: create a new conversation (with an optional initial prompt), list conversations, read conversation metadata and run state, rename, archive, pin, star, tag, or group conversations, and delete conversations. Use when the user asks to list, rename, pin, star, archive, delete, or start conversations, including the current one, or when a script, plugin, or automation needs to manage conversations outside of subagent tool calls.": {
+      "zh": "透過 HTTP+JSON 以程式方式管理本機 Antigravity 對話：建立新對話（可附初始提示）、列出對話、讀取對話中繼資料與執行狀態、重新命名、封存、釘選、標星、標籤或分組對話，以及刪除對話。當使用者要求列出、重新命名、釘選、標星、封存、刪除或開始對話（包含目前對話），或腳本、外掛、自動化需要在子代理工具呼叫之外管理對話時使用。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "conversations Manage local Antigravity conversations programmatically over HTTP+JSON: create a new conversation (with an…": {
+      "zh": "透過 HTTP+JSON 以程式方式管理本機 Antigravity 對話：建立新對話（可附初始提示）、列出對話、讀取對話中繼資料與執行狀態、重新命名、封存、釘選、標星、標籤或分組對話，以及刪除對話。當使用者要求列出、重新命名、釘選、標星、封存、刪除或開始對話（包含目前對話），或腳本、外掛、自動化需要在子代理工具呼叫之外管理對話時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "generative_ui How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown.": {
+      "zh": "如何在聊天中或作為獨立產物內嵌呈現豐富的互動式 HTML 元件。當你想向使用者展示圖表、資料視覺化、互動控制項、教學導覽，或任何超越純文字與 Markdown 的豐富視覺內容時使用。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "generative_ui How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill …": {
+      "zh": "如何在聊天中或作為獨立產物內嵌呈現豐富的互動式 HTML 元件。當你想向使用者展示圖表、資料視覺化、互動控制項、教學導覽，或任何超越純文字與 Markdown 的豐富視覺內容時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "mcp-app-development Build, package, and debug MCP Apps for Antigravity: MCP server tools whose results render as interactive UI in the conversation, in the side pane, or full-page from the sidebar. Use when adding a UI to an MCP tool, building or theming the app itself, packaging it as a plugin, or debugging an app that doesn't render or behave as expected.": {
+      "zh": "建置、封裝與除錯 Antigravity 的 MCP Apps：其結果在對話、側邊面板或側邊欄全頁中呈現為互動式 UI 的 MCP 伺服器工具。用於為 MCP 工具新增 UI、建置或主題化應用程式本身、將其封裝為外掛，或除錯無法呈現或行為異常的應用程式。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "mcp-app-development Build, package, and debug MCP Apps for Antigravity: MCP server tools whose results render as interac…": {
+      "zh": "建置、封裝與除錯 Antigravity 的 MCP Apps：其結果在對話、側邊面板或側邊欄全頁中呈現為互動式 UI 的 MCP 伺服器工具。用於為 MCP 工具新增 UI、建置或主題化應用程式本身、將其封裝為外掛，或除錯無法呈現或行為異常的應用程式。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "migrate-agent-settings Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from other coding agents (Claude Code, Codex, Cursor, Gemini CLI) into one new Antigravity plugin. Use when the user wants to bring over, import, or migrate their setup or config from another agent or tool. Don't use for installing Marketplace plugins or authoring a new plugin from scratch (use the plugin skill).": {
+      "zh": "將使用者的 MCP 伺服器、技能、斜線指令、子代理與指示檔案從其他編碼代理（Claude Code、Codex、Cursor、Gemini CLI）遷移至一個新的 Antigravity 外掛。當使用者想要從其他代理或工具匯入、遷移其設定或組態時使用。不適用於安裝 Marketplace 外掛或從零建立新外掛（請使用 plugin 技能）。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "migrate-agent-settings Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from ot…": {
+      "zh": "將使用者的 MCP 伺服器、技能、斜線指令、子代理與指示檔案從其他編碼代理（Claude Code、Codex、Cursor、Gemini CLI）遷移至一個新的 Antigravity 外掛。當使用者想要從其他代理或工具匯入、遷移其設定或組態時使用。不適用於安裝 Marketplace 外掛或從零建立新外掛（請使用 plugin 技能）。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "migrate-workflows Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files.": {
+      "zh": "自動將舊版工作流程遷移為現代技能，橫跨全域與工作區設定。掃描現有工作流程、建立目標 SKILL.md 檔案，並安全封存舊工作流程檔案。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "migrate-workflows Automatically migrate legacy workflows to modern skills across global and workspace configurations. Sc…": {
+      "zh": "自動將舊版工作流程遷移為現代技能，橫跨全域與工作區設定。掃描現有工作流程、建立目標 SKILL.md 檔案，並安全封存舊工作流程檔案。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm (Preview & Quota Heavy) Run a swarm: several agents working in parallel on one task, each in its own conversation, collaborating through a shared message board. Use when the work splits into pieces that can be done at the same time, or when a second pair of eyes should check the first pair's work.": {
+      "zh": "（預覽與配額密集）執行 swarm：多個代理在一個任務上並行工作，各自在獨立對話中，透過共享訊息板協作。當工作可拆分成可同時進行的部分，或需要第二方複核第一方工作時使用。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm (Preview & Quota Heavy) Run a swarm: several agents working in parallel on one task, each in its own conversation,…": {
+      "zh": "（預覽與配額密集）執行 swarm：多個代理在一個任務上並行工作，各自在獨立對話中，透過共享訊息板協作。當工作可拆分成可同時進行的部分，或需要第二方複核第一方工作時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "permissioned-github Guidelines for interacting with GitHub and request permissions from the user when commands fail due to restrictions in the agent environment.": {
+      "zh": "與 GitHub 互動的指南，並在代理環境限制導致指令失敗時向使用者請求權限。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "permissioned-github Guidelines for interacting with GitHub and request permissions from the user when commands fail due …": {
+      "zh": "與 GitHub 互動的指南，並在代理環境限制導致指令失敗時向使用者請求權限。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "plugin How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and disable as a single unit. Use this skill when the user wants to enable, disable, install or uninstall a plugin, when they want to create a new plugin, or when a new customization should be packaged into a plugin rather than left loose. Also triggered by the /plugin slash command. Don't use for the underlying customization system itself — discovery roots, loading priority, or authoring a standalone skill, agent, rule, hook or MCP server outside a plugin; see the customizations guide skill for those.": {
+      "zh": "如何管理與建立外掛 -- 將技能、代理、規則、MCP 伺服器與 Hook 打包成單一單位安裝、啟用與停用的命名空間套件。當使用者想要啟用、停用、安裝或解除安裝外掛，或想要建立新外掛，或新的自訂應打包成外掛而非散落放置時使用。也可由 /plugin 斜線指令觸發。不適用於底層自訂系統本身 -- 探索根目錄、載入優先順序，或在外掛之外撰寫獨立技能、代理、規則、Hook 或 MCP 伺服器；請參閱 customizations guide 技能。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "plugin How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that instal…": {
+      "zh": "如何管理與建立外掛 —— 將技能、代理、規則、MCP 伺服器與 Hook 打包成單一單位安裝、啟用與停用的命名空間套件。當使用者想要啟用、停用、安裝或解除安裝外掛，或想要建立新外掛，或新的自訂應打包成外掛而非散落放置時使用。也可由 /plugin 斜線指令觸發。不適用於底層自訂系統本身 —— 探索根目錄、載入優先順序，或在外掛之外撰寫獨立技能、代理、規則、Hook 或 MCP 伺服器；請參閱 customizations guide 技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "run-workflow How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use when a task splits into many independent or staged pieces of agent work (fan out over files, modules, bugs, or review angles, then aggregate), or when the user asks for a workflow. Don't use for a single delegated task (use a subagent) or for legacy workflow files (see migrate-workflows).": {
+      "zh": "如何使用 run_workflow 工具撰寫並執行動態工作流程腳本：以 Python 腳本透過 agent、parallel、pipeline 與 phase 編排多個代理。當任務可拆分成許多獨立或分階段的代理工作（對檔案、模組、錯誤或審查角度展開，再彙總），或使用者要求工作流程時使用。不適用於單一委派任務（請用子代理）或舊版工作流程檔案（請參閱 migrate-workflows）。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "run-workflow How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestra…": {
+      "zh": "如何使用 `run_workflow` 工具撰寫並執行動態工作流程腳本：以 Python 腳本透過 `agent`、`parallel`、`pipeline` 與 `phase` 編排多個代理。當任務可拆分成許多獨立或分階段的代理工作（對檔案、模組、錯誤或審查角度展開，再彙總），或使用者要求工作流程時使用。不適用於單一委派任務（請用子代理）或舊版工作流程檔案（請參閱 migrate-workflows）。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_monitor ONLY for the native-swarm worker whose brief says it is the monitor. On a timer, it checks whether the whole swarm has stalled and calls on the one member who can unstick it. Coordinators and other workers: do not load this.": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 monitor。依計時器檢查整個 swarm 是否停滯，並呼叫唯一能解除僵局的成員。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_monitor ONLY for the native-swarm worker whose brief says it is the monitor. On a timer, it checks whether the who…": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 monitor。依計時器檢查整個 swarm 是否停滯，並呼叫唯一能解除僵局的成員。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_narrator ONLY for the native-swarm worker whose brief says it is the narrator. It watches the board and keeps the facts behind the user's Overview (view.json) current. Coordinators and other workers: do not load this.": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 narrator。監看訊息板，並讓使用者 Overview（view.json）背後的事實保持最新。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_narrator ONLY for the native-swarm worker whose brief says it is the narrator. It watches the board and keeps the …": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 narrator。監看訊息板，並讓使用者 Overview（view.json）背後的事實保持最新。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_pane ONLY for the coordinator of an active /swarm session. What the coordinator writes so the Swarm UI's Overview can show the swarm's goal, its groups of work and a screenshot timeline; load it before you brief and add the first workers. Outside /swarm, do not load this.": {
+      "zh": "僅供進行中 /swarm 工作階段的協調者使用。協調者寫入內容，讓 Swarm UI 的 Overview 能顯示 swarm 的目標、工作分組與截圖時間軸；在向第一個工作者簡報前載入。在 /swarm 之外，請勿載入。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "swarm_pane ONLY for the coordinator of an active /swarm session. What the coordinator writes so the Swarm UI's Overview …": {
+      "zh": "僅供進行中 /swarm 工作階段的協調者使用。協調者寫入內容，讓 Swarm UI 的 Overview 能顯示 swarm 的目標、工作分組與截圖時間軸；在向第一個工作者簡報前載入。在 /swarm 之外，請勿載入。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "ui-plugin-navigation Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. Use when a running UI plugin's panel would help with what the user is doing, or right after the user enables a new UI plugin pane and a shortcut to open it is handy.": {
+      "zh": "探索與目前任務相關的 UI 外掛面板，並在聊天中呈現一鍵藥丸按鈕，於側邊面板開啟（切換）它們。當執行中的 UI 外掛面板有助於目前工作，或使用者剛啟用新的 UI 外掛面板且需要快捷開啟時使用。",
+      "status": "translated",
+      "context": "skill menu",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "ui-plugin-navigation Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open…": {
+      "zh": "探索與目前任務相關的 UI 外掛面板，並在聊天中呈現一鍵藥丸按鈕，於側邊面板開啟（切換）它們。當執行中的 UI 外掛面板有助於目前工作，或使用者剛啟用新的 UI 外掛面板且需要快捷開啟時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:26+08:00",
+      "first_seen": "2026-11-30T10:47:26+08:00"
+    },
+    "agy-customizations Comprehensive guide and reference for the Antigravity Customization System. Use to explain how custom...": {
+      "zh": "Antigravity 自訂系統的完整指南與參考。用於解釋自訂系統的運作方式、載入優先順序、探索機制，並指導建立技能、規則、外掛、Hook 與 MCP 伺服器。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "antigravity-guide Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including t...": {
+      "zh": "提供 Google Antigravity (AGY) 的完整指南、快速參考與網站地圖，包含 Antigravity CLI (agy)、Antigravity 2.0、Antigravity IDE、Python SDK、斜線指令、快捷鍵與自訂（技能、規則、MCP、sidecar）。當使用者詢問如何使用、設定或自訂 Antigravity、AGY、agy CLI、Antigravity IDE 或 Antigravity 2.0 時啟用此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "automation Interactive guide to design and create a scheduled background automation. Use this skill when the user wants ...": {
+      "zh": "設計與建立排程背景自動化的互動指南。當使用者想要建立自動化或週期性排程任務時使用（例如「每天早上摘要我的郵件」、「每週一寄送待辦清單」）。也可由 /automation 斜線指令觸發。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "conversations Manage local Antigravity conversations programmatically over HTTP+JSON: create a new conversation (with an...": {
+      "zh": "透過 HTTP+JSON 以程式方式管理本機 Antigravity 對話：建立新對話（可附初始提示）、列出對話、讀取對話中繼資料與執行狀態、重新命名、封存、釘選、標星、標籤或分組對話，以及刪除對話。當使用者要求列出、重新命名、釘選、標星、封存、刪除或開始對話（包含目前對話），或腳本、外掛、自動化需要在子代理工具呼叫之外管理對話時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "generative_ui How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill ...": {
+      "zh": "如何在聊天中或作為獨立產物內嵌呈現豐富的互動式 HTML 元件。當你想向使用者展示圖表、資料視覺化、互動控制項、教學導覽，或任何超越純文字與 Markdown 的豐富視覺內容時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "mcp-app-development Build, package, and debug MCP Apps for Antigravity: MCP server tools whose results render as interac...": {
+      "zh": "建置、封裝與除錯 Antigravity 的 MCP Apps：其結果在對話、側邊面板或側邊欄全頁中呈現為互動式 UI 的 MCP 伺服器工具。用於為 MCP 工具新增 UI、建置或主題化應用程式本身、將其封裝為外掛，或除錯無法呈現或行為異常的應用程式。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "migrate-agent-settings Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from ot...": {
+      "zh": "將使用者的 MCP 伺服器、技能、斜線指令、子代理與指示檔案從其他編碼代理（Claude Code、Codex、Cursor、Gemini CLI）遷移至一個新的 Antigravity 外掛。當使用者想要從其他代理或工具匯入、遷移其設定或組態時使用。不適用於安裝 Marketplace 外掛或從零建立新外掛（請使用 plugin 技能）。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "migrate-workflows Automatically migrate legacy workflows to modern skills across global and workspace configurations. Sc...": {
+      "zh": "自動將舊版工作流程遷移為現代技能，橫跨全域與工作區設定。掃描現有工作流程、建立目標 SKILL.md 檔案，並安全封存舊工作流程檔案。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "swarm (Preview & Quota Heavy) Run a swarm: several agents working in parallel on one task, each in its own conversation,...": {
+      "zh": "（預覽與配額密集）執行 swarm：多個代理在一個任務上並行工作，各自在獨立對話中，透過共享訊息板協作。當工作可拆分成可同時進行的部分，或需要第二方複核第一方工作時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "permissioned-github Guidelines for interacting with GitHub and request permissions from the user when commands fail due ...": {
+      "zh": "與 GitHub 互動的指南，並在代理環境限制導致指令失敗時向使用者請求權限。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "plugin How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that instal...": {
+      "zh": "如何管理與建立外掛 -- 將技能、代理、規則、MCP 伺服器與 Hook 打包成單一單位安裝、啟用與停用的命名空間套件。當使用者想要啟用、停用、安裝或解除安裝外掛，或想要建立新外掛，或新的自訂應打包成外掛而非散落放置時使用。也可由 /plugin 斜線指令觸發。不適用於底層自訂系統本身 -- 探索根目錄、載入優先順序，或在外掛之外撰寫獨立技能、代理、規則、Hook 或 MCP 伺服器；請參閱 customizations guide 技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "run-workflow How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestra...": {
+      "zh": "如何使用 run_workflow 工具撰寫並執行動態工作流程腳本：以 Python 腳本透過 agent、parallel、pipeline 與 phase 編排多個代理。當任務可拆分成許多獨立或分階段的代理工作（對檔案、模組、錯誤或審查角度展開，再彙總），或使用者要求工作流程時使用。不適用於單一委派任務（請用子代理）或舊版工作流程檔案（請參閱 migrate-workflows）。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "swarm_monitor ONLY for the native-swarm worker whose brief says it is the monitor. On a timer, it checks whether the who...": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 monitor。依計時器檢查整個 swarm 是否停滯，並呼叫唯一能解除僵局的成員。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "swarm_narrator ONLY for the native-swarm worker whose brief says it is the narrator. It watches the board and keeps the ...": {
+      "zh": "僅供 native-swarm 工作者使用，其簡報指出它是 narrator。監看訊息板，並讓使用者 Overview（view.json）背後的事實保持最新。協調者與其他工作者：請勿載入此技能。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "swarm_pane ONLY for the coordinator of an active /swarm session. What the coordinator writes so the Swarm UI's Overview ...": {
+      "zh": "僅供進行中 /swarm 工作階段的協調者使用。協調者寫入內容，讓 Swarm UI 的 Overview 能顯示 swarm 的目標、工作分組與截圖時間軸；在向第一個工作者簡報前載入。在 /swarm 之外，請勿載入。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
+    },
+    "ui-plugin-navigation Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open...": {
+      "zh": "探索與目前任務相關的 UI 外掛面板，並在聊天中呈現一鍵藥丸按鈕，於側邊面板開啟（切換）它們。當執行中的 UI 外掛面板有助於目前工作，或使用者剛啟用新的 UI 外掛面板且需要快捷開啟時使用。",
+      "status": "translated",
+      "context": "skill menu (truncated)",
+      "note": "",
+      "updated_at": "2026-11-30T10:47:57+08:00",
+      "first_seen": "2026-11-30T10:47:57+08:00"
     }
   },
   "patterns": [
@@ -3384,5 +3913,71 @@
       "flags": ""
     }
   ],
-  "protected": []
+  "protected": [
+    "Antigravity",
+    "AGY",
+    "Google",
+    "Gemini",
+    "Chrome",
+    "Chromium",
+    "Electron",
+    "Windows",
+    "macOS",
+    "Linux",
+    "WSL",
+    "GitHub",
+    "Git",
+    "MCP",
+    "LLM",
+    "AI",
+    "API",
+    "SDK",
+    "CLI",
+    "GUI",
+    "UI",
+    "URL",
+    "URI",
+    "JSON",
+    "YAML",
+    "CSV",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "Node.js",
+    "npm",
+    "SSH",
+    "OAuth",
+    "HTTP",
+    "HTTPS",
+    "WebSocket",
+    "WebRTC",
+    "gRPC",
+    "REST",
+    "CPU",
+    "GPU",
+    "RAM",
+    "PID",
+    "ID",
+    "UUID",
+    "JWT",
+    "TLS",
+    "SSL",
+    "DNS",
+    "Docker",
+    "Kubernetes",
+    "SQL",
+    "PDF",
+    "Markdown",
+    "Copilot",
+    "Claude",
+    "GPT",
+    "OpenAI",
+    "Anthropic",
+    "VS Code",
+    "JetBrains",
+    "Vim",
+    "Emacs"
+  ]
 }
