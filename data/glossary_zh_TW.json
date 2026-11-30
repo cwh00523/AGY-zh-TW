@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-11-30T11:31:02+08:00",
+  "updated_at": "2026-11-30T11:40:20+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -4687,26 +4687,122 @@
     "No swarm in this conversation": {
       "zh": "此對話中沒有 swarm。",
       "status": "translated",
-      "context": "swarm UI",
+      "context": "marketplace UI",
       "note": "",
-      "updated_at": "2026-11-30T11:31:02+08:00",
+      "updated_at": "2026-11-30T11:40:20+08:00",
       "first_seen": "2026-11-30T11:31:02+08:00"
     },
     "Open this pane from a conversation to see its swarm. Swarms started there appear here automatically; start one with /swarm.": {
       "zh": "從對話中開啟此面板以查看其 swarm。在該處啟動的 swarm 會自動顯示於此；使用 /swarm 開始一個。",
       "status": "translated",
-      "context": "swarm UI",
+      "context": "marketplace UI",
       "note": "",
-      "updated_at": "2026-11-30T11:31:02+08:00",
+      "updated_at": "2026-11-30T11:40:20+08:00",
       "first_seen": "2026-11-30T11:31:02+08:00"
     },
     "Watching for a swarm": {
       "zh": "正在等待 swarm...",
       "status": "translated",
-      "context": "swarm UI",
+      "context": "marketplace UI",
       "note": "",
-      "updated_at": "2026-11-30T11:31:02+08:00",
+      "updated_at": "2026-11-30T11:40:20+08:00",
       "first_seen": "2026-11-30T11:31:02+08:00"
+    },
+    "No results found": {
+      "zh": "找不到結果",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Featured": {
+      "zh": "精選",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "More Plugins": {
+      "zh": "更多外掛",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Explore other marketplace customizations": {
+      "zh": "探索其他 Marketplace 自訂",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Build with Google": {
+      "zh": "使用 Google 建置",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Design, Creative & Media": {
+      "zh": "設計、創意與媒體",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Science": {
+      "zh": "科學",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Productivity & Project Management": {
+      "zh": "生產力與專案管理",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Cloud Hosting & Deployment": {
+      "zh": "雲端託管與部署",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Developer Tools": {
+      "zh": "開發者工具",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Business": {
+      "zh": "商務",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Google does not control the availability or functionality of third party developer tools. Your data from third party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data in accordance with the Google Privacy Policy, found here: https://policies.google.com/privacy": {
+      "zh": "Google 不控制第三方開發者工具的可用性或功能。連接至您的 Antigravity 執行個體的第三方開發者工具資料可能會與 Google 共用。Google 將依照 Google 隱私權政策保護任何此类資料，政策請見：https://policies.google.com/privacy",
+      "status": "translated",
+      "context": "marketplace UI",
+      "note": "",
+      "updated_at": "2026-11-30T11:40:20+08:00",
+      "first_seen": "2026-11-30T11:40:20+08:00"
     }
   },
   "patterns": [
