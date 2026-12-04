@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-12-04T10:59:31+08:00",
+  "updated_at": "2026-12-04T11:06:31+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -5133,6 +5133,1150 @@
       "note": "Permissions and Environment settings translation",
       "updated_at": "2026-12-04T10:59:31+08:00",
       "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Connect an account so the agent can run automations while you're offline.": {
+      "zh": "連接帳戶，以便代理在您離線時執行自動化任務。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Set up or change a remote automation in chat": {
+      "zh": "在聊天中設定或變更遠端自動化",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Describe what should run and when — the agent will ask any follow-up questions and configure the schedule for you.": {
+      "zh": "描述應執行的內容與時間 — 代理會詢問任何後續問題並為您設定排程。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Set up in chat": {
+      "zh": "在聊天中設定",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "No automations yet": {
+      "zh": "尚無自動化任務",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Run a prompt on a schedule, like a morning summary of yesterday's changes. Runs show up here.": {
+      "zh": "依排程執行提示詞，例如昨日變更的早晨摘要。執行紀錄會顯示在此處。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search customizations...": {
+      "zh": "搜尋自訂項目…",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "No updates available": {
+      "zh": "無可用更新",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Details": {
+      "zh": "詳細資料",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Marketplace": {
+      "zh": "Marketplace",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Installed": {
+      "zh": "已安裝",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Workspace": {
+      "zh": "Google Workspace",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect to Google Workspace, including Docs, Sheets, Slides, Drive, Calendar, and Gmail.": {
+      "zh": "連接至 Google Workspace，包含 Docs、Sheets、Slides、Drive、Calendar 與 Gmail。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Docs": {
+      "zh": "Google Docs",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Read, draft, and edit docs.": {
+      "zh": "讀取、起草與編輯文件。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Sheets": {
+      "zh": "Google Sheets",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Read, write, and format spreadsheets.": {
+      "zh": "讀取、寫入與格式化試算表。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Slides": {
+      "zh": "Google Slides",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Read, edit, and export presentations.": {
+      "zh": "讀取、編輯與匯出簡報。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Drive": {
+      "zh": "Google Drive",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search, upload, download, and share files.": {
+      "zh": "搜尋、上傳、下載與分享檔案。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Calendar": {
+      "zh": "Google Calendar",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Check availability, schedule events, and RSVP.": {
+      "zh": "檢查空閒時間、排程活動與回覆邀請。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Gmail": {
+      "zh": "Gmail",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search, read, draft, and send emails in Gmail.": {
+      "zh": "在 Gmail 中搜尋、讀取、起草與傳送電子郵件。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build on Google": {
+      "zh": "使用 Google 建置",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": {
+      "zh": "在 Google 開發者平台上建置，包含 Android、Chrome、Gemini 與 Google Cloud。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Gemini API": {
+      "zh": "Gemini API",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Genie 4 interactive worlds, and Gemini API CLI, including text, image, video, speech, and music generation, managed agents, and real-time multimodal streaming.": {
+      "zh": "使用 Gemini Interactions API、Decisions API、Live API、Genie 4 互動世界與 Gemini API CLI 建置應用程式與 Shell 工作流程，包含文字、圖片、影片、語音與音樂生成、託管代理以及即時多模態串流。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build applications with the Gemini Interactions API and Live API, including text, image, video, and speech generation, managed agents, and real-time multimodal streaming.": {
+      "zh": "使用 Gemini Interactions API 與 Live API 建置應用程式，包含文字、圖片、影片與語音生成、託管代理以及即時多模態串流。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Chrome DevTools": {
+      "zh": "Chrome DevTools",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer": {
+      "zh": "使用 Chrome DevTools 與 Puppeteer 在 Chrome 中進行可靠的自動化、深入除錯與效能分析",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Android CLI": {
+      "zh": "Android CLI",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Core tools and knowledge required to develop for Android.": {
+      "zh": "Android 開發所需的核心工具與知識。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Firebase": {
+      "zh": "Firebase",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.": {
+      "zh": "使用 Firebase 的後端、AI 與營運基礎架構建立原型、建置與執行使用者喜愛的現代應用程式。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Robotics": {
+      "zh": "機器人技術",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Robotics skills for any robot: 3D perception, collision-free motion planning, visual servoing, robot bring-up, sim2real, agent iteration, MuJoCo simulation, SimReady 3D asset authoring and physics auditing, and a live MuJoCo Studio 3D web sidecar.": {
+      "zh": "適用於任何機器人的機器人技能：3D 感知、無碰撞運動規劃、視覺伺服控制、機器人啟動、Sim2Real、代理迭代、MuJoCo 模擬、SimReady 3D 資產創作與物理審計，以及即時 MuJoCo Studio 3D Web Sidecar。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google Antigravity SDK": {
+      "zh": "Google Antigravity SDK",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Using the Google Antigravity Python SDK to build AI agents": {
+      "zh": "使用 Google Antigravity Python SDK 建置 AI 代理",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Design, creative, and media": {
+      "zh": "設計、創意與媒體",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Design, creative, and media tools.": {
+      "zh": "設計、創意與媒體工具。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Canva": {
+      "zh": "Canva",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server.": {
+      "zh": "使用 Canva MCP 伺服器建立、編輯、審閱、調整大小與品牌檢查 Canva 設計。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Figma": {
+      "zh": "Figma",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Turn Figma designs into production code, map components with Code Connect, and create or edit Figma files in Antigravity.": {
+      "zh": "將 Figma 設計轉換為生產程式碼，透過 Code Connect 對應元件，並在 Antigravity 中建立或編輯 Figma 檔案。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "invideo": {
+      "zh": "invideo",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect your agent to invideo's AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land.": {
+      "zh": "將您的代理連接至 invideo 的原生 AI 影片編輯器。它能在真實時間軸上進行剪輯、調色與混音，同時您可以即時觀看每項變更生效。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Kling AI": {
+      "zh": "Kling AI",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Create and edit images with Kling Image 4.0, generate Kling 4.0 and Flash videos with supported HDR settings, reuse Elements, and track tasks.": {
+      "zh": "使用 Kling Image 4.0 建立與編輯圖片，產生支援 HDR 設定的 Kling 4.0 與 Flash 影片，重複使用元素並追蹤任務。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Mobbin": {
+      "zh": "Mobbin",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system, with the references behind every change.": {
+      "zh": "為您的 AI 代理提供 60 萬+ 個真實應用程式畫面及使用技能。包含 Mobbin MCP 與一項能根據真實 App 設計模式在您的設計系統中重新設計畫面的技能，並附帶每項變更背後的參考。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Science Overview": {
+      "zh": "科學總覽",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Antigravity for science highlights, and an overview of the main science plugins.": {
+      "zh": "科學研究領域的 Antigravity 亮點，以及主要科學外掛概述。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Scientific Literature": {
+      "zh": "科學文獻",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search, synthesize, and review scientific literature, clinical trials, and preprints.": {
+      "zh": "搜尋、綜合與審閱科學文獻、臨床試驗與預印本。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Structural Biology": {
+      "zh": "結構生物學",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Tools to analyze protein sequence, structure, function, interactions, and pathways.": {
+      "zh": "分析蛋白質序列、結構、功能、交互作用與途徑的工具。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Genomics": {
+      "zh": "基因體學",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease.": {
+      "zh": "AlphaGenome 與主要遺傳學資料庫，用於分析 DNA 變異、基因調節以及基因與疾病之間的關聯。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Chemistry": {
+      "zh": "化學",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Tools to work with molecules, their properties, and the data associated with them.": {
+      "zh": "處理分子、其性質及相關資料的工具。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Mass Spectrometry": {
+      "zh": "質譜分析",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Collection of tools for tandem mass spectrometry (MS/MS) analysis, including spectrum preprocessing, GNPS and MoNA spectral library search, SIRIUS formula prediction, and MetFrag and MAGMa fragment annotation.": {
+      "zh": "串聯質譜 (MS/MS) 分析工具集，包含圖譜預處理、GNPS 與 MoNA 圖譜庫搜尋、SIRIUS 分子式預測，以及 MetFrag 與 MAGMa 碎片註解。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Productivity and project management": {
+      "zh": "生產力與專案管理",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Plan work, track issues, sign documents, and manage your notes and files.": {
+      "zh": "規劃工作、追蹤問題、簽署文件並管理您的筆記與檔案。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "ClickUp": {
+      "zh": "ClickUp",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect Antigravity to your ClickUp workspace — manage tasks, track time, and collaborate with your team without switching context.": {
+      "zh": "將 Antigravity 連接至您的 ClickUp 工作區 — 管理任務、追蹤時間並與團隊協作，無須切換 context。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Docusign": {
+      "zh": "Docusign",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build, test, and debug Docusign integrations with developer skills for authentication, template-based signing, envelope status, and troubleshooting.": {
+      "zh": "使用適用於驗證、範本簽署、信封狀態與除錯的開發者技能建置、測試與除錯 Docusign 整合。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Dropbox": {
+      "zh": "Dropbox",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect Antigravity to Dropbox to search, inspect, summarize, share, collect uploads, organize folders, and clean up files with confirmation for write actions.": {
+      "zh": "將 Antigravity 連接至 Dropbox 以進行搜尋、檢查、摘要、分享、收集上傳、整理資料夾與清理檔案，寫入操作會要求確認。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Granola": {
+      "zh": "Granola",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "The AI notepad for meetings. Connect to your meeting history and use your conversation context to get things done.": {
+      "zh": "會議專用的 AI 筆記本。連接至您的會議歷史紀錄，並利用對話 context 完成工作。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Linear": {
+      "zh": "Linear",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": {
+      "zh": "適用於團隊與代理的產品開發系統。從 Antigravity 管理您 Linear 工作區中的問題、專案與文件。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Cloud hosting and deployment": {
+      "zh": "雲端託管與部署",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Deploy and host your apps, sites, and their backends.": {
+      "zh": "部署與託管您的應用程式、網站及其後端。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Cloudflare": {
+      "zh": "Cloudflare",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build, deploy and manage apps on Cloudflare Workers, storage and AI, with platform skills and the Cloudflare API through one MCP server.": {
+      "zh": "透過一個 MCP 伺服器，利用平台技能與 Cloudflare API 在 Cloudflare Workers、儲存空間與 AI 上建置、部署與管理應用程式。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Netlify": {
+      "zh": "Netlify",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build and deploy on Netlify: functions, edge functions, blobs, database, identity, forms, image CDN, caching, and AI Gateway, plus the Netlify MCP server.": {
+      "zh": "在 Netlify 上建置與部署：函式、邊緣函式、Blob、資料庫、身分驗證、表單、圖片 CDN、快取與 AI Gateway，以及 Netlify MCP 伺服器。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Railway": {
+      "zh": "Railway",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Deploy, configure, monitor, and troubleshoot apps, databases, and infrastructure on Railway from Antigravity with Railway's agent skill and hosted MCP server.": {
+      "zh": "使用 Railway 的代理技能與託管 MCP 伺服器，從 Antigravity 在 Railway 上部署、設定、監控與除錯應用程式、資料庫及基礎架構。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Spacefast": {
+      "zh": "Spacefast",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Turn an idea into a website, dashboard, report, or small web tool you can share. Build it in chat or bring your own work, and publish it with Spacefast.": {
+      "zh": "將想法轉換為您可以分享的網站、儀表板、報告或小型 Web 工具。在聊天中建置或導入您自己的作品，並透過 Spacefast 發布。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Vercel": {
+      "zh": "Vercel",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build and deploy web apps and AI agents on Vercel with skills for Next.js, AI SDK, and cloud services, plus the official Vercel MCP server.": {
+      "zh": "使用適用於 Next.js、AI SDK 與雲端服務的技能，以及官方 Vercel MCP 伺服器在 Vercel 上建置與部署 Web 應用程式和 AI 代理。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Wix": {
+      "zh": "Wix",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build Wix apps and headless sites, and manage Wix stores, bookings, CMS and more, with Wix CLI skills and the official Wix MCP server.": {
+      "zh": "使用 Wix CLI 技能與官方 Wix MCP 伺服器建置 Wix 應用程式與 Headless 網站，並管理 Wix 商店、預約、CMS 等等。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Developer tools": {
+      "zh": "開發者工具",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "APIs, services, and tools to build, test, secure, and run your apps.": {
+      "zh": "用於建置、測試、保護與執行應用程式的 API、服務與工具。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Arize AX": {
+      "zh": "Arize AX",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Query Arize AX projects, traces, datasets, and experiments from Antigravity, with skills for tracing, evals, and prompt optimization.": {
+      "zh": "使用適用於追蹤、評估與提示詞最佳化的技能，從 Antigravity 查詢 Arize AX 專案、追蹤、資料集與實驗。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Auth0": {
+      "zh": "Auth0",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Add Auth0 authentication to any app: login, MFA, SSO, Organizations, RBAC, custom domains, and branding. Debug auth errors and migrate from other providers.": {
+      "zh": "為任何應用程式新增 Auth0 身分驗證：登入、MFA、SSO、組織、RBAC、自訂網域與品牌宣傳。除錯驗證錯誤並從其他提供者遷移。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Base44": {
+      "zh": "Base44",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build and deploy Base44 full-stack apps: CLI project management, JavaScript/TypeScript SDK development, and production troubleshooting skills.": {
+      "zh": "建置與部署 Base44 全棧應用程式：CLI 專案管理、JavaScript/TypeScript SDK 開發與生產除錯技能。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Better Stack": {
+      "zh": "Better Stack",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Investigate incidents, check who's on call, and query logs, metrics, traces, errors and RUM in Better Stack. Build dashboards and manage uptime monitors.": {
+      "zh": "在 Better Stack 中調查事件、檢查誰在值班並查詢紀錄、指標、追蹤、錯誤與 RUM。建立儀表板與管理正常運行時間監控。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Browserbase": {
+      "zh": "Browserbase",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Give your agent a real browser: navigate, click, type, screenshot, and extract data from any site, locally or on Browserbase cloud browsers.": {
+      "zh": "為您的代理提供真實的瀏覽器：在本機或 Browserbase 雲端瀏覽器中瀏覽、按一下、輸入、截圖並從任何網站擷取資料。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Clerk": {
+      "zh": "Clerk",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Add authentication and user management with Clerk. Skills for setup, frameworks, organizations, billing, webhooks, and testing, plus the Clerk MCP server.": {
+      "zh": "使用 Clerk 新增身分驗證與使用者管理。包含適用於設定、框架、組織、計費、Webhooks 與測試的技能，以及 Clerk MCP 伺服器。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Commerce": {
+      "zh": "商務",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Payments, CRM, accounting, data, identity, customer support, marketing, and workflow automation.": {
+      "zh": "付款、CRM、會計、資料、身分驗證、客戶支援、行銷與工作流程自動化。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Bigin": {
+      "zh": "Bigin",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Manage your Bigin CRM from Antigravity: review pipelines, find contacts and deals, log calls, plan follow-ups, and email customers.": {
+      "zh": "從 Antigravity 管理您的 Bigin CRM：審閱管道、尋找聯絡人與交易、記錄通話、規劃後續追蹤並傳送電子郵件給客戶。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Databricks": {
+      "zh": "Databricks",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration. On CLI v1.27.0+, the skills tag CLI requests with loaded skill names in the User-Agent, sent to your Databricks workspace or account and, for some auth types, the token provider. Opt out with DATABRICKS_CLI_DISABLE_TELEMETRY=1.": {
+      "zh": "適用於 CLI、Apps、Lakebase、模型服務、Lakeflow Jobs、Spark 宣告式管道、宣告式自動化套件 (DABs) 以及傳統至無伺服器遷移的 Databricks 技能。在 CLI v1.27.0+ 上，技能會在 User-Agent 中以已載入的技能名稱標記 CLI 要求，傳送至您的 Databricks 工作區或帳戶。可設定 DATABRICKS_CLI_DISABLE_TELEMETRY=1 停用。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Intercom": {
+      "zh": "Intercom",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search Intercom conversations, contacts, and companies, spot support trends, and install the Intercom Messenger with secure identity verification.": {
+      "zh": "搜尋 Intercom 對話、聯絡人與公司、掌握支援趨勢，並安裝附帶安全身分驗證的 Intercom Messenger。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Levels.fyi": {
+      "zh": "Levels.fyi",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Salaries, jobs & career advice. Levels.fyi is your career companion to ensure you get paid fairly and find jobs you'll love.": {
+      "zh": "薪資、職缺與職涯建議。Levels.fyi 是您的職涯夥伴，確保您獲得合理的報酬並找到喜愛的工作。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Semrush": {
+      "zh": "Semrush",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "SEO workflows on live Semrush data: keyword research, site audits, backlinks, competitor, traffic and market analytics, PPC, and AI brand visibility.": {
+      "zh": "基於即時 Semrush 資料的 SEO 工作流程：關鍵字研究、網站審計、反向連結、競爭對手、流量與市場分析、PPC 以及 AI 品牌能見度。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Stripe": {
+      "zh": "Stripe",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Accept payments and grow your business. Stripe's official MCP server enables AI agents to manage customers, products, prices, payment links, invoices, subscriptions, and refunds, as well as search Stripe documentation.": {
+      "zh": "收取付款並拓展您的業務。Stripe 官方 MCP 伺服器使 AI 代理能夠管理客戶、產品、價格、付款連結、發票、訂閱與退款，以及搜尋 Stripe 文件。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "More plugins": {
+      "zh": "更多外掛",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Explore other Marketplace customizations": {
+      "zh": "探索其他 Marketplace 自訂",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Looker": {
+      "zh": "Looker",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect to your managed Looker MCP server to explore data, run saved Looks, build dashboards, and validate LookML.": {
+      "zh": "連接至您託管的 Looker MCP 伺服器以探索資料、執行已儲存的 Looks、建置儀表板並驗證 LookML。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Harvey": {
+      "zh": "Harvey",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Connect Harvey's legal AI to Antigravity for general legal Q&A, Vault project document analysis, and specialized knowledge source research.": {
+      "zh": "將 Harvey 的法律 AI 連接至 Antigravity，用於一般法律問答、Vault 專案文件分析與專業知識源研究。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "n8n": {
+      "zh": "n8n",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Build, test, and manage n8n workflows and Agents through your instance MCP server. Use official skills for node setup, credentials, and debugging.": {
+      "zh": "透過您的執行個體 MCP 伺服器建置、測試與管理 n8n 工作流程與代理。使用官方技能進行節點設定、憑證與除錯。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Adspirer Marketing Analytics": {
+      "zh": "Adspirer 行銷分析",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Read-only marketing analytics: report spend, conversions, CPA and ROAS across ad platforms, GA4 and Search Console. It never changes your accounts.": {
+      "zh": "唯讀行銷分析：回報廣告平台、GA4 與 Search Console 的支出、轉換率、CPA 與 ROAS。絕不會變更您的帳戶。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Any.do": {
+      "zh": "Any.do",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Manage Any.do personal tasks, workspace boards and sections, subtasks, reminders, and connected calendar events from your agent.": {
+      "zh": "從您的代理管理 Any.do 個人任務、工作區看板與區段、子任務、提醒事項以及已連接的日曆活動。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "cobrief": {
+      "zh": "cobrief",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Search European procurement data and manage your tender pipeline.": {
+      "zh": "搜尋歐洲採購資料並管理您的標案管道。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Google does not control the availability or functionality of third-party developer tools. Data from third-party developer tools connected to your Antigravity instance may be shared with Google. Google will protect any such data according to Google's Privacy Policy available at: https://policies.google.com/privacy https://policies.google.com/privacy": {
+      "zh": "Google 不控制第三方開發者工具的可用性或功能。連接至您的 Antigravity 執行個體的第三方開發者工具資料可能會與 Google 共用。Google 將依照 Google 隱私權政策保護任何此類資料，政策請見：https://policies.google.com/privacy https://policies.google.com/privacy",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "The breakdown below shows token usage from customizations like rules, skills, and MCP. If a budget is exceeded, large rules are demoted to path pointers and large customizations are excluded automatically.": {
+      "zh": "下方的拆解顯示來自規則、技能與 MCP 等自訂項目的 Token 使用量。若超出預算，大型規則會降級為路徑指標，且大型自訂項目會自動被排除。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Change...": {
+      "zh": "變更…",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "+ Add Folder": {
+      "zh": "+ 新增資料夾",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Add Folder": {
+      "zh": "新增資料夾",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Danger Zone": {
+      "zh": "危險區域",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Delete project": {
+      "zh": "刪除專案",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Manage project folders and settings.": {
+      "zh": "管理專案資料夾與設定。",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "System UI": {
+      "zh": "系統 UI",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Verbose": {
+      "zh": "詳細",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
+    },
+    "Strong": {
+      "zh": "強烈",
+      "status": "translated",
+      "context": "UI settings and Marketplace",
+      "note": "Batch UI translation",
+      "updated_at": "2026-12-04T11:06:31+08:00",
+      "first_seen": "2026-12-04T11:06:31+08:00"
     }
   },
   "patterns": [
