@@ -6,5 +6,6 @@
   "SSH", "OAuth", "HTTP", "HTTPS", "WebSocket", "WebRTC", "gRPC", "REST",
   "CPU", "GPU", "RAM", "PID", "ID", "UUID", "JWT", "TLS", "SSL", "DNS",
   "Docker", "Kubernetes", "SQL", "PDF", "Markdown", "Copilot", "Claude",
-  "GPT", "OpenAI", "Anthropic", "VS Code", "JetBrains", "Vim", "Emacs"
+  "GPT", "OpenAI", "Anthropic", "VS Code", "JetBrains", "Vim", "Emacs",
+  "Orchestrator", "Executor"
 ]

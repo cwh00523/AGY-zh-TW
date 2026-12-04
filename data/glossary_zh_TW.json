@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-11-30T11:40:20+08:00",
+  "updated_at": "2026-12-04T10:59:31+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -2748,9 +2748,10 @@
     "Tool permissions": {
       "zh": "工具權限",
       "status": "translated",
-      "context": "ui",
-      "note": "",
-      "updated_at": "2026-11-29T02:06:56+08:00"
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
     },
     "Network access rules": {
       "zh": "網路存取規則",
@@ -3310,9 +3311,10 @@
     "Learn more": {
       "zh": "了解更多",
       "status": "translated",
-      "context": "settings",
-      "note": "",
-      "updated_at": "2026-11-29T02:10:01+08:00"
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
     },
     "Legal Help": {
       "zh": "法律說明",
@@ -4803,6 +4805,334 @@
       "note": "",
       "updated_at": "2026-11-30T11:40:20+08:00",
       "first_seen": "2026-11-30T11:40:20+08:00"
+    },
+    "Orchestrator Settings": {
+      "zh": "Orchestrator 設定",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.": {
+      "zh": "選擇 Orchestrator 使用的模型。大型且更聰明的 Orchestrator 模型搭配更快、更便宜的 Executor 模型，能以更少的 Token 數量提供高品質結果。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Choose the models Orchestrator uses.": {
+      "zh": "選擇 Orchestrator 使用的模型。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.": {
+      "zh": "大型且更聰明的 Orchestrator 模型搭配更快、更便宜的 Executor 模型，能以更少的 Token 數量提供高品質結果。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Orchestrator Model": {
+      "zh": "Orchestrator 模型",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.": {
+      "zh": "規劃工作、進行設計決策並審查結果。請選擇頂級模型。你也可以在模型選單的 Orchestrator 列中為每個對話單獨選擇。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Plans the work, makes design decisions, and reviews the result.": {
+      "zh": "規劃工作、進行設計決策並審查結果。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Pick a top-tier model.": {
+      "zh": "請選擇頂級模型。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "You can also pick one per conversation from the Orchestrator row in the model menu.": {
+      "zh": "你也可以在模型選單的 Orchestrator 列中為每個對話單獨選擇。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Executor Model": {
+      "zh": "Executor 模型",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.": {
+      "zh": "執行計畫：進行搜尋、編輯、建置與測試。請選擇速度更快、價格更便宜的模型。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Carries out the plan: searches, edits, builds, and tests.": {
+      "zh": "執行計畫：進行搜尋、編輯、建置與測試。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Pick a faster, cheaper model.": {
+      "zh": "請選擇速度更快、價格更便宜的模型。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Orchestrator Settings translation",
+      "updated_at": "2026-12-04T10:55:21+08:00",
+      "first_seen": "2026-12-04T10:55:21+08:00"
+    },
+    "Configure what the agent can do in local and cloud conversations. Learn more.": {
+      "zh": "設定代理在本機與雲端對話中可執行的動作。了解更多。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Configure what the agent can do in local and cloud conversations.": {
+      "zh": "設定代理在本機與雲端對話中可執行的動作。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Learn more.": {
+      "zh": "了解更多。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "This computer": {
+      "zh": "這部電腦",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Controls actions the agent can take.": {
+      "zh": "控制代理可執行的動作。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Controls what the agent can do.": {
+      "zh": "控制代理可執行的動作。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Cloud": {
+      "zh": "雲端",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Controls permissions for cloud conversations.": {
+      "zh": "控制雲端對話的權限。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Seasonal touches": {
+      "zh": "季節限定細節",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Small holiday details through Jan 1": {
+      "zh": "至 1 月 1 日止的節慶小細節",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Context and quota indicator": {
+      "zh": "Context 與配額指示器",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.": {
+      "zh": "在傳送按鈕旁顯示 Context 視窗的使用容量。按一下即可查看詳細拆解與您的模型配額。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Show how full the context window is next to the send button.": {
+      "zh": "在傳送按鈕旁顯示 Context 視窗的使用容量。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Click it for a breakdown and to see your model quota.": {
+      "zh": "按一下即可查看詳細拆解與您的模型配額。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Show system notifications when your action is needed or the agent finishes.": {
+      "zh": "當需要您的操作或代理完成時顯示系統通知。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Environment": {
+      "zh": "環境",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Configure global network secrets and environment variables for your cloud environments.": {
+      "zh": "為您的雲端環境設定全域網路密鑰與環境變數。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Network secrets": {
+      "zh": "網路密鑰",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": {
+      "zh": "絕不暴露於您的環境內部。僅在傳送至允許主機的要求時由代理伺服器注入。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Never exposed inside your environment.": {
+      "zh": "絕不暴露於您的環境內部。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Injected by the proxy only on requests to allowed hosts.": {
+      "zh": "僅在傳送至允許主機的要求時由代理伺服器注入。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "No global network secrets saved yet.": {
+      "zh": "尚無已儲存的全域網路密鑰。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Environment variables": {
+      "zh": "環境變數",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Available directly inside your environment. Code running in the environment can read these values.": {
+      "zh": "可以直接在您的環境內部使用。在環境中執行的程式碼可以讀取這些數值。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Available directly inside your environment.": {
+      "zh": "可以直接在您的環境內部使用。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Code running in the environment can read these values.": {
+      "zh": "在環境中執行的程式碼可以讀取這些數值。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "No global environment variables saved yet.": {
+      "zh": "尚無已儲存的全域環境變數。",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
+    },
+    "Command Palette": {
+      "zh": "命令面板",
+      "status": "translated",
+      "context": "settings UI",
+      "note": "Permissions and Environment settings translation",
+      "updated_at": "2026-12-04T10:59:31+08:00",
+      "first_seen": "2026-12-04T10:59:31+08:00"
     }
   },
   "patterns": [
