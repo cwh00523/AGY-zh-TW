@@ -2,7 +2,7 @@
   "schema": 2,
   "locale": "zh-TW",
   "version": "1.0.0",
-  "updated_at": "2026-12-04T11:08:18+08:00",
+  "updated_at": "2026-12-04T11:12:55+08:00",
   "entries": {
     "File": {
       "zh": "檔案",
@@ -6398,6 +6398,214 @@
       "note": "Android CLI and Swarm UI translation",
       "updated_at": "2026-12-04T11:08:18+08:00",
       "first_seen": "2026-12-04T11:08:18+08:00"
+    },
+    "Your plan:": {
+      "zh": "您的計畫：",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Upgrade to AI Ultra": {
+      "zh": "升級至 AI Ultra",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "+ Add secret": {
+      "zh": "+ 新增密鑰",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "+ Add variable": {
+      "zh": "+ 新增變數",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Every command requires approval.": {
+      "zh": "每個指令都需要批准。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Ask before sensitive operations.": {
+      "zh": "執行敏感操作前詢問。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Auto": {
+      "zh": "自動",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Automatically decide if commands run.": {
+      "zh": "自動決定是否執行指令。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Run all commands without restrictions.": {
+      "zh": "不受限制地執行所有指令。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Send after the current tool call.": {
+      "zh": "在目前的工具呼叫完成後傳送。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Default Dark": {
+      "zh": "預設深色",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Legacy Dark": {
+      "zh": "傳統深色",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Select Resource(s)": {
+      "zh": "選擇資源",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "+ Add Resource": {
+      "zh": "+ 新增資源",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Uploaded files and connected resources are mounted in your cloud environment.": {
+      "zh": "上傳的檔案與連接的資源會掛載於您的雲端環境中。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Skip": {
+      "zh": "略過",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Files and resources in cloud workspaces": {
+      "zh": "雲端工作區中的檔案與資源",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Here's how uploaded files, attachments, and connected resources work in your cloud environment": {
+      "zh": "以下是上傳的檔案、附件與連接的資源在您的雲端環境中運作的方式",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Stored and mounted in your cloud environment": {
+      "zh": "儲存並掛載於您的雲端環境中",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Uploaded project files and in-chat attachments are stored on Google servers and mounted into your cloud sandbox so your agent can read and work with them.": {
+      "zh": "上傳的專案檔案與聊天附件儲存於 Google 伺服器，並掛載至您的雲端沙盒，以便代理讀取與處理。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Connected Google Drive and GitHub resources": {
+      "zh": "已連接的 Google Drive 與 GitHub 資源",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Files, folders, and repositories you connect are accessible to your agent in this project, including during background or scheduled runs.": {
+      "zh": "您連接的檔案、資料夾與儲存庫可在本專案中供代理存取，包含背景或排程執行期間。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Manage and delete your data anytime": {
+      "zh": "隨時管理與刪除您的資料",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Remove individual uploaded files or connected resources in Project Settings, or delete a project or conversation to remove its stored files.": {
+      "zh": "在「專案設定」中移除單一上傳檔案或連接資源，或刪除專案或對話以移除其儲存的檔案。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Avoid uploading highly sensitive data and verify actions taken by your agent. Make sure you have the necessary rights to any content or files that you upload, including content of minors. Don't generate content that infringes on others' rights, including content that deceives, harasses, or harms. When using Antigravity, you must comply with Google's Prohibited Use Policy. Your use is subject to the Google Antigravity Terms of Service and Google Privacy Policy.": {
+      "zh": "請避免上傳高度敏感資料，並核驗代理執行的動作。請確保您擁有上傳內容或檔案（包含未成年人內容）的必要權利。請勿生成侵犯他人權利的內容，包含欺騙、騷擾或造成傷害的內容。使用 Antigravity 時，您必須遵守 Google 的禁止使用政策。您的使用受 Google Antigravity 服務條款與 Google 隱私權政策約束。",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
+    },
+    "Got it": {
+      "zh": "知道了",
+      "status": "translated",
+      "context": "UI Modals and Settings",
+      "note": "Cloud resources and Execution modes translation",
+      "updated_at": "2026-12-04T11:12:55+08:00",
+      "first_seen": "2026-12-04T11:12:55+08:00"
     }
   },
   "patterns": [
